@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-04-28T12:09:32Z'
   archived: false
   _history:
-    - t: '2026-11-22T23:06:52.272Z'
-      v: 220
     - t: '2026-11-23T05:19:29.007Z'
       v: 220
     - t: '2026-11-23T17:09:11.402Z'
@@ -37,7 +35,9 @@ metrics:
       v: 220
     - t: '2026-11-28T00:58:03.146Z'
       v: 220
-  lastAutoUpdated: '2026-11-28T00:58:03.146Z'
+    - t: '2026-11-28T14:55:56.774Z'
+      v: 220
+  lastAutoUpdated: '2026-11-28T14:55:56.774Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/token-minter-mcp
@@ -65,7 +65,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/token-minter-mcp.git
        cd token-minter-mcp/server
-  lastFetched: '2026-11-28T00:58:10.980Z'
+  lastFetched: '2026-11-28T14:56:05.338Z'
 repoInfo:
   language: JavaScript
   license: MIT
