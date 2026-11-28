@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-04-23T06:40:21Z'
   archived: false
   _history:
-    - t: '2026-11-23T05:19:25.119Z'
-      v: 950
     - t: '2026-11-23T17:09:06.713Z'
       v: 950
     - t: '2026-11-24T03:43:12.774Z'
@@ -39,7 +37,9 @@ metrics:
       v: 950
     - t: '2026-11-28T14:55:53.433Z'
       v: 950
-  lastAutoUpdated: '2026-11-28T14:55:53.433Z'
+    - t: '2026-11-28T23:15:08.719Z'
+      v: 950
+  lastAutoUpdated: '2026-11-28T23:15:08.719Z'
 fetch:
   github: lazy-dinosaur/ccxt-mcp
 readme:
@@ -53,7 +53,7 @@ readme:
     - Search historical OHLCV data
     - 'Trading Functions:'
     - Create market/limit orders
-  lastFetched: '2026-11-28T14:56:01.210Z'
+  lastFetched: '2026-11-28T23:15:17.642Z'
 repoInfo:
   language: TypeScript
   license: MIT
