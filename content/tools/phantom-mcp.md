@@ -15,8 +15,6 @@ metrics:
   githubStars: 89
   weeklyGrowthPct: 9
   _history:
-    - t: '2026-11-24T16:52:04.444Z'
-      v: 65027
     - t: '2026-11-25T01:50:32.139Z'
       v: 65027
     - t: '2026-11-25T16:40:23.238Z'
@@ -39,7 +37,9 @@ metrics:
       v: 70466
     - t: '2026-11-29T14:54:57.201Z'
       v: 70628
-  lastAutoUpdated: '2026-11-29T14:54:57.201Z'
+    - t: '2026-11-29T23:37:57.009Z'
+      v: 70628
+  lastAutoUpdated: '2026-11-29T23:37:57.009Z'
 fetch:
   npm: '@phantom/mcp-server'
 summary_en: >-

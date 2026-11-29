@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-11-11T15:14:38Z'
   archived: false
   _history:
-    - t: '2026-11-24T16:51:57.224Z'
-      v: 400
     - t: '2026-11-25T01:50:26.154Z'
       v: 400
     - t: '2026-11-25T16:40:15.952Z'
@@ -40,7 +38,9 @@ metrics:
       v: 400
     - t: '2026-11-29T14:54:51.440Z'
       v: 400
-  lastAutoUpdated: '2026-11-29T14:54:51.440Z'
+    - t: '2026-11-29T23:37:51.038Z'
+      v: 400
+  lastAutoUpdated: '2026-11-29T23:37:51.038Z'
 fetch:
   github: nirholas/Binance-MCP
 readme:
@@ -57,7 +57,7 @@ readme:
 
     # Build the project
     npm run build
-  lastFetched: '2026-11-29T14:54:59.627Z'
+  lastFetched: '2026-11-29T23:37:59.474Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION

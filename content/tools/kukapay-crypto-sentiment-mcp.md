@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-03-27T22:59:59Z'
   archived: false
   _history:
-    - t: '2026-11-24T16:52:02.290Z'
-      v: 470
     - t: '2026-11-25T01:50:30.277Z'
       v: 470
     - t: '2026-11-25T16:40:20.928Z'
@@ -37,7 +35,9 @@ metrics:
       v: 480
     - t: '2026-11-29T14:54:55.361Z'
       v: 480
-  lastAutoUpdated: '2026-11-29T14:54:55.361Z'
+    - t: '2026-11-29T23:37:54.900Z'
+      v: 480
+  lastAutoUpdated: '2026-11-29T23:37:54.900Z'
   weeklyGrowthPct: 2
 fetch:
   github: kukapay/crypto-sentiment-mcp
@@ -83,7 +83,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/crypto-sentiment-mcp.git
        cd crypto-sentiment-mcp
-  lastFetched: '2026-11-29T14:55:05.407Z'
+  lastFetched: '2026-11-29T23:38:06.271Z'
 repoInfo:
   language: Python
   license: MIT
