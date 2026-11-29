@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-10-29T10:32:10Z'
   archived: false
   _history:
-    - t: '2026-11-23T17:09:10.028Z'
-      v: 8160
     - t: '2026-11-24T03:43:15.270Z'
       v: 8160
     - t: '2026-11-24T16:52:01.908Z'
@@ -40,7 +38,9 @@ metrics:
       v: 8210
     - t: '2026-11-28T23:15:11.950Z'
       v: 8210
-  lastAutoUpdated: '2026-11-28T23:15:11.950Z'
+    - t: '2026-11-29T05:09:27.678Z'
+      v: 8210
+  lastAutoUpdated: '2026-11-29T05:09:27.678Z'
 fetch:
   github: krakenfx/kraken-cli
 readme:
@@ -101,7 +101,7 @@ readme:
     - name: utility
       count: 1
       description: No · Interactive setup (the REPL is the kraken-shell binary)
-  lastFetched: '2026-11-28T23:15:20.710Z'
+  lastFetched: '2026-11-29T05:09:36.824Z'
 repoInfo:
   language: Rust
   license: MIT

@@ -15,8 +15,6 @@ metrics:
   githubStars: 1365
   weeklyGrowthPct: 0
   _history:
-    - t: '2026-11-23T17:09:07.225Z'
-      v: 32107
     - t: '2026-11-24T03:43:13.261Z'
       v: 32117
     - t: '2026-11-24T16:51:58.979Z'
@@ -39,7 +37,9 @@ metrics:
       v: 32150
     - t: '2026-11-28T23:15:09.282Z'
       v: 32160
-  lastAutoUpdated: '2026-11-28T23:15:09.282Z'
+    - t: '2026-11-29T05:09:25.410Z'
+      v: 32160
+  lastAutoUpdated: '2026-11-29T05:09:25.410Z'
   lastPush: '2026-11-25T16:02:39Z'
   archived: false
 fetch:
@@ -47,13 +47,13 @@ fetch:
   npm: '@coinbase/agentkit'
 readme:
   about: Every agent deserves a wallet.
-  lastFetched: '2026-11-28T23:15:18.148Z'
+  lastFetched: '2026-11-29T05:09:34.305Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
   topics: []
   contributors: 90
-  openIssues: 525
+  openIssues: 529
   archived: false
   createdAt: '2024-10-31T20:40:22Z'
   defaultBranch: main

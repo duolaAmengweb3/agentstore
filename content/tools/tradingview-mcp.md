@@ -10,13 +10,11 @@ tagline_en: 'TradingView MCP — live crypto / stock screener + advanced TA, 206
 tagline_zh: 'TradingView MCP:实时 crypto / 股票筛选 + 高级 TA 指标,2065 star'
 metrics:
   smitheryCalls: 2065
-  githubStars: 5348
+  githubStars: 5352
   weeklyGrowthPct: 0
   lastPush: '2026-11-28T18:39:31Z'
   archived: false
   _history:
-    - t: '2026-11-23T17:09:13.748Z'
-      v: 53310
     - t: '2026-11-24T03:43:18.246Z'
       v: 53310
     - t: '2026-11-24T16:52:05.451Z'
@@ -39,14 +37,16 @@ metrics:
       v: 53470
     - t: '2026-11-28T23:15:14.758Z'
       v: 53480
-  lastAutoUpdated: '2026-11-28T23:15:14.758Z'
+    - t: '2026-11-29T05:09:30.965Z'
+      v: 53520
+  lastAutoUpdated: '2026-11-29T05:09:30.965Z'
 fetch:
   github: atilaahmettaner/tradingview-mcp
 readme:
   about: >-
     15 seconds, real output (market data as of 13 Oct 2026) · this server,
     hosted as TradingMCP · watch in full quality
-  lastFetched: '2026-11-28T23:15:24.656Z'
+  lastFetched: '2026-11-29T05:09:40.746Z'
 repoInfo:
   language: Python
   license: MIT
