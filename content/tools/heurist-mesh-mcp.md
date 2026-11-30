@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-03-25T17:30:33Z'
   archived: false
   _history:
-    - t: '2026-11-25T16:40:20.161Z'
-      v: 670
     - t: '2026-11-26T01:27:46.809Z'
       v: 670
     - t: '2026-11-26T16:13:53.153Z'
@@ -37,7 +35,9 @@ metrics:
       v: 670
     - t: '2026-11-30T05:47:23.935Z'
       v: 670
-  lastAutoUpdated: '2026-11-30T05:47:23.935Z'
+    - t: '2026-11-30T18:06:19.589Z'
+      v: 670
+  lastAutoUpdated: '2026-11-30T18:06:19.589Z'
   weeklyGrowthPct: 0
 fetch:
   github: heurist-network/heurist-mesh-mcp-server
@@ -68,7 +68,7 @@ readme:
     - '"mesh-tool-server"'
     - '],'
     - '"HEURIST_API_KEY": "your-api-key-here"  // Update this key'
-  lastFetched: '2026-11-30T05:47:32.163Z'
+  lastFetched: '2026-11-30T18:06:30.051Z'
 repoInfo:
   language: Python
   license: MIT
