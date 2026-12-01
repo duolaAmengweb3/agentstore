@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-05-06T08:52:14Z'
   archived: false
   _history:
-    - t: '2026-11-26T01:27:47.791Z'
-      v: 240
     - t: '2026-11-26T16:13:54.034Z'
       v: 240
     - t: '2026-11-27T01:24:42.502Z'
@@ -37,7 +35,9 @@ metrics:
       v: 250
     - t: '2026-11-30T18:06:20.646Z'
       v: 250
-  lastAutoUpdated: '2026-11-30T18:06:20.646Z'
+    - t: '2026-12-01T13:49:54.637Z'
+      v: 250
+  lastAutoUpdated: '2026-12-01T13:49:54.637Z'
   weeklyGrowthPct: 4
 fetch:
   github: kukapay/rug-check-mcp
@@ -52,7 +52,7 @@ readme:
     - >-
       Structured Output — Returns detailed token information including name,
       symbol, Snif score, market cap, price, supply, risks, and audit status.
-  lastFetched: '2026-11-30T18:06:31.927Z'
+  lastFetched: '2026-12-01T13:50:11.970Z'
 repoInfo:
   language: Python
   license: MIT
