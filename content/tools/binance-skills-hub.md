@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-11-12T14:05:39Z'
   archived: false
   _history:
-    - t: '2026-11-26T16:13:49.932Z'
-      v: 12340
     - t: '2026-11-27T01:24:38.410Z'
       v: 12330
     - t: '2026-11-27T15:58:48.735Z'
@@ -38,7 +36,9 @@ metrics:
       v: 12360
     - t: '2026-12-01T13:49:48.935Z'
       v: 12350
-  lastAutoUpdated: '2026-12-01T13:49:48.935Z'
+    - t: '2026-12-02T14:48:01.257Z'
+      v: 12350
+  lastAutoUpdated: '2026-12-02T14:48:01.257Z'
 fetch:
   github: binance/binance-skills-hub
 readme:
@@ -47,7 +47,7 @@ readme:
     access to crypto: both centralized and decentralized. Search tokens, execute
     trades, track wallets, monitor signals, and interact with DeFi protocols,
     all through natural language.
-  lastFetched: '2026-12-01T13:50:01.313Z'
+  lastFetched: '2026-12-02T14:48:12.820Z'
 repoInfo:
   language: Python
   license: null
@@ -57,7 +57,7 @@ repoInfo:
     - crypto
     - skills
   contributors: 4
-  openIssues: 43
+  openIssues: 42
   archived: false
   createdAt: '2026-03-03T08:15:46Z'
   defaultBranch: main

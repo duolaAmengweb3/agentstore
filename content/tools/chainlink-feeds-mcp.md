@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-07-24T13:18:32Z'
   archived: false
   _history:
-    - t: '2026-11-26T16:13:50.911Z'
-      v: 70
     - t: '2026-11-27T01:24:39.414Z'
       v: 70
     - t: '2026-11-27T15:58:49.646Z'
@@ -37,7 +35,9 @@ metrics:
       v: 70
     - t: '2026-12-01T13:49:50.201Z'
       v: 70
-  lastAutoUpdated: '2026-12-01T13:49:50.201Z'
+    - t: '2026-12-02T14:48:02.487Z'
+      v: 70
+  lastAutoUpdated: '2026-12-02T14:48:02.487Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/chainlink-feeds-mcp
@@ -69,7 +69,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/chainlink-feeds-mcp.git
        cd chainlink-feeds-mcp
-  lastFetched: '2026-12-01T13:50:03.353Z'
+  lastFetched: '2026-12-02T14:48:14.122Z'
 repoInfo:
   language: JavaScript
   license: MIT

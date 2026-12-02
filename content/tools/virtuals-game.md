@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-03-06T15:30:04Z'
   archived: false
   _history:
-    - t: '2026-11-26T16:13:57.137Z'
-      v: 920
     - t: '2026-11-27T01:24:45.276Z'
       v: 920
     - t: '2026-11-27T15:58:55.361Z'
@@ -40,17 +38,19 @@ metrics:
       v: 920
     - t: '2026-12-01T13:49:58.465Z'
       v: 920
-  lastAutoUpdated: '2026-12-01T13:49:58.465Z'
+    - t: '2026-12-02T14:48:10.780Z'
+      v: 920
+  lastAutoUpdated: '2026-12-02T14:48:10.780Z'
 fetch:
   github: game-by-virtuals/game-node
 readme:
-  lastFetched: '2026-12-01T13:50:17.319Z'
+  lastFetched: '2026-12-02T14:48:25.451Z'
 repoInfo:
   language: TypeScript
   license: MIT
   topics: []
   contributors: 46
-  openIssues: 38
+  openIssues: 39
   archived: false
   createdAt: '2025-01-09T08:56:42Z'
   defaultBranch: main

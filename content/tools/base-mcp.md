@@ -13,12 +13,10 @@ tagline_zh: 'Base L2 官方工具包(含 CDP 钱包):链上操作 + 事务 + 分
 metrics:
   npmMonthly: 4821
   githubStars: 352
-  weeklyGrowthPct: 0
+  weeklyGrowthPct: -0.0
   lastPush: '2026-05-13T20:07:50Z'
   archived: true
   _history:
-    - t: '2026-11-26T16:13:50.127Z'
-      v: 8341
     - t: '2026-11-27T01:24:38.645Z'
       v: 8351
     - t: '2026-11-27T15:58:48.905Z'
@@ -41,12 +39,14 @@ metrics:
       v: 8341
     - t: '2026-12-01T13:49:49.033Z'
       v: 8341
-  lastAutoUpdated: '2026-12-01T13:49:49.033Z'
+    - t: '2026-12-02T14:48:01.480Z'
+      v: 8341
+  lastAutoUpdated: '2026-12-02T14:48:01.480Z'
 fetch:
   github: base/base-mcp
 readme:
   about: This repository has been archived and is no longer maintained.
-  lastFetched: '2026-12-01T13:50:00.174Z'
+  lastFetched: '2026-12-02T14:48:12.400Z'
 repoInfo:
   language: TypeScript
   license: MIT

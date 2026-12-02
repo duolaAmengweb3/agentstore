@@ -11,11 +11,9 @@ tagline_zh: 'dYdX v4 官方 SDK(TS / Python / Rust),但无官方 MCP / AI agent 
 metrics:
   githubStars: 120
   weeklyGrowthPct: 0
-  lastPush: '2026-12-01T01:47:43Z'
+  lastPush: '2026-12-01T17:17:52Z'
   archived: false
   _history:
-    - t: '2026-11-26T16:13:51.899Z'
-      v: 1200
     - t: '2026-11-27T01:24:40.442Z'
       v: 1200
     - t: '2026-11-27T15:58:50.937Z'
@@ -38,16 +36,18 @@ metrics:
       v: 1200
     - t: '2026-12-01T13:49:51.547Z'
       v: 1200
-  lastAutoUpdated: '2026-12-01T13:49:51.547Z'
+    - t: '2026-12-02T14:48:04.369Z'
+      v: 1200
+  lastAutoUpdated: '2026-12-02T14:48:04.369Z'
 fetch:
   github: dydxprotocol/v4-clients
 readme:
-  lastFetched: '2026-12-01T13:50:05.743Z'
+  lastFetched: '2026-12-02T14:48:16.480Z'
 repoInfo:
   language: JavaScript
   license: NOASSERTION
   topics: []
-  contributors: 44
+  contributors: 45
   openIssues: 39
   archived: false
   createdAt: '2023-08-16T05:00:21Z'
