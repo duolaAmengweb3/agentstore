@@ -10,11 +10,9 @@ tagline_en: Nodit official MCP — multi-chain indexed data with ready-to-query 
 tagline_zh: 'Nodit 官方 MCP:多链索引数据 + 即用 schema'
 metrics:
   githubStars: 23
-  lastPush: '2026-11-10T06:51:52Z'
+  lastPush: '2026-12-03T09:06:02Z'
   archived: false
   _history:
-    - t: '2026-11-27T01:24:43.723Z'
-      v: 230
     - t: '2026-11-27T15:58:54.084Z'
       v: 230
     - t: '2026-11-28T00:58:03.759Z'
@@ -37,7 +35,9 @@ metrics:
       v: 230
     - t: '2026-12-02T14:48:08.670Z'
       v: 230
-  lastAutoUpdated: '2026-12-02T14:48:08.670Z'
+    - t: '2026-12-03T19:14:32.111Z'
+      v: 230
+  lastAutoUpdated: '2026-12-03T19:14:32.111Z'
   weeklyGrowthPct: 0
 fetch:
   github: noditlabs/nodit-mcp-server
@@ -59,7 +59,7 @@ readme:
     - >-
       Easily develop with blockchain MCP in both local and remote integration,
       depending on your workflow needs.
-  lastFetched: '2026-12-02T14:48:22.719Z'
+  lastFetched: '2026-12-03T19:14:45.172Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0

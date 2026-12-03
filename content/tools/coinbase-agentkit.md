@@ -11,12 +11,10 @@ tagline_en: >-
   50+ actions)
 tagline_zh: 'Coinbase 官方:给 AI agent 一个钱包(EVM + Solana + Base),50+ 动作'
 metrics:
-  npmMonthly: 17860
-  githubStars: 1365
-  weeklyGrowthPct: -2
+  npmMonthly: 17668
+  githubStars: 1366
+  weeklyGrowthPct: -4
   _history:
-    - t: '2026-11-27T01:24:39.809Z'
-      v: 32041
     - t: '2026-11-27T15:58:50.322Z'
       v: 32532
     - t: '2026-11-28T00:58:00.327Z'
@@ -39,7 +37,9 @@ metrics:
       v: 32010
     - t: '2026-12-02T14:48:03.480Z'
       v: 31510
-  lastAutoUpdated: '2026-12-02T14:48:03.480Z'
+    - t: '2026-12-03T19:14:27.367Z'
+      v: 31328
+  lastAutoUpdated: '2026-12-03T19:14:27.367Z'
   lastPush: '2026-11-25T16:02:39Z'
   archived: false
 fetch:
@@ -47,7 +47,7 @@ fetch:
   npm: '@coinbase/agentkit'
 readme:
   about: Every agent deserves a wallet.
-  lastFetched: '2026-12-02T14:48:14.920Z'
+  lastFetched: '2026-12-03T19:14:37.864Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
