@@ -9,12 +9,10 @@ score: 7.3
 tagline_en: Chainlink onchain price feeds MCP
 tagline_zh: Chainlink 链上价格源 MCP
 metrics:
-  githubStars: 7
+  githubStars: 8
   lastPush: '2025-07-24T13:18:32Z'
   archived: false
   _history:
-    - t: '2026-11-27T15:58:49.646Z'
-      v: 70
     - t: '2026-11-28T00:57:59.793Z'
       v: 70
     - t: '2026-11-28T14:55:53.452Z'
@@ -37,8 +35,10 @@ metrics:
       v: 70
     - t: '2026-12-03T19:14:26.597Z'
       v: 70
-  lastAutoUpdated: '2026-12-03T19:14:26.597Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-04T12:34:56.471Z'
+      v: 80
+  lastAutoUpdated: '2026-12-04T12:34:56.471Z'
+  weeklyGrowthPct: 14
 fetch:
   github: kukapay/chainlink-feeds-mcp
 readme:
@@ -69,7 +69,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/chainlink-feeds-mcp.git
        cd chainlink-feeds-mcp
-  lastFetched: '2026-12-03T19:14:37.235Z'
+  lastFetched: '2026-12-04T12:35:06.368Z'
 repoInfo:
   language: JavaScript
   license: MIT
