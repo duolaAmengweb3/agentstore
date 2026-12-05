@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-12-03T03:32:45Z'
   archived: false
   _history:
-    - t: '2026-11-28T00:58:04.115Z'
-      v: 530
     - t: '2026-11-28T14:55:57.879Z'
       v: 530
     - t: '2026-11-28T23:15:14.149Z'
@@ -37,7 +35,9 @@ metrics:
       v: 530
     - t: '2026-12-04T12:35:01.830Z'
       v: 530
-  lastAutoUpdated: '2026-12-04T12:35:01.830Z'
+    - t: '2026-12-05T00:31:23.903Z'
+      v: 530
+  lastAutoUpdated: '2026-12-05T00:31:23.903Z'
   weeklyGrowthPct: 0
 fetch:
   github: pancakeswap/pancakeswap-ai
@@ -57,7 +57,7 @@ readme:
     links
 
     /plugin install pancakeswap-farming   # Farming planner
-  lastFetched: '2026-12-04T12:35:13.596Z'
+  lastFetched: '2026-12-05T00:31:33.845Z'
 repoInfo:
   language: JavaScript
   license: null

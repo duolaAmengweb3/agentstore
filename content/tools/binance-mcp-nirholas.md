@@ -13,11 +13,9 @@ tagline_zh: '社区最全的币安 MCP:478+ 个 endpoint 覆盖现货 / margin /
 metrics:
   githubStars: 40
   weeklyGrowthPct: 0
-  lastPush: '2026-11-11T15:14:38Z'
+  lastPush: '2026-12-04T20:53:12Z'
   archived: false
   _history:
-    - t: '2026-11-28T00:57:59.092Z'
-      v: 400
     - t: '2026-11-28T14:55:52.591Z'
       v: 400
     - t: '2026-11-28T23:15:07.774Z'
@@ -40,7 +38,9 @@ metrics:
       v: 400
     - t: '2026-12-04T12:34:55.423Z'
       v: 400
-  lastAutoUpdated: '2026-12-04T12:34:55.423Z'
+    - t: '2026-12-05T00:31:18.353Z'
+      v: 400
+  lastAutoUpdated: '2026-12-05T00:31:18.353Z'
 fetch:
   github: nirholas/Binance-MCP
 readme:
@@ -57,7 +57,7 @@ readme:
 
     # Build the project
     npm run build
-  lastFetched: '2026-12-04T12:35:04.900Z'
+  lastFetched: '2026-12-05T00:31:25.882Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION

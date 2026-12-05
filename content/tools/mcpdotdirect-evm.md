@@ -12,11 +12,9 @@ metrics:
   npmMonthly: 8921
   githubStars: 381
   weeklyGrowthPct: 0
-  lastPush: '2026-12-04T08:11:44Z'
+  lastPush: '2026-12-04T23:48:35Z'
   archived: false
   _history:
-    - t: '2026-11-28T00:58:03.531Z'
-      v: 12731
     - t: '2026-11-28T14:55:57.099Z'
       v: 12731
     - t: '2026-11-28T23:15:13.308Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12731
     - t: '2026-12-04T12:35:00.931Z'
       v: 12731
-  lastAutoUpdated: '2026-12-04T12:35:00.931Z'
+    - t: '2026-12-05T00:31:23.106Z'
+      v: 12731
+  lastAutoUpdated: '2026-12-05T00:31:23.106Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -82,7 +82,7 @@ readme:
       description: Get latest block data · network
     - name: get_transaction
       description: 'Get transaction details · txHash, network'
-  lastFetched: '2026-12-04T12:35:12.599Z'
+  lastFetched: '2026-12-05T00:31:32.999Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -94,7 +94,7 @@ repoInfo:
     - mcp
     - mcp-server
   contributors: 11
-  openIssues: 20
+  openIssues: 21
   archived: false
   createdAt: '2025-03-08T23:00:04Z'
   defaultBranch: main
