@@ -11,12 +11,10 @@ tagline_en: >-
   Orca / Wormhole built in
 tagline_zh: 'Solana 默认 agent framework(SendAI),60+ 动作,Jupiter / Drift / Orca 全内置'
 metrics:
-  npmMonthly: 4520
+  npmMonthly: 4287
   githubStars: 1778
-  weeklyGrowthPct: -5
+  weeklyGrowthPct: -6
   _history:
-    - t: '2026-11-28T14:55:58.601Z'
-      v: 23522
     - t: '2026-11-28T23:15:14.554Z'
       v: 23522
     - t: '2026-11-29T05:09:30.674Z'
@@ -39,7 +37,9 @@ metrics:
       v: 22300
     - t: '2026-12-05T00:31:24.293Z'
       v: 22300
-  lastAutoUpdated: '2026-12-05T00:31:24.293Z'
+    - t: '2026-12-05T15:03:37.643Z'
+      v: 22067
+  lastAutoUpdated: '2026-12-05T15:03:37.643Z'
   lastPush: '2026-05-14T18:46:54Z'
   archived: false
 fetch:
@@ -56,7 +56,7 @@ readme:
     - const keyPair = Keypair.fromSecretKey(bs58.decode("YOUR_SECRET_KEY"))
     - const wallet = new KeypairWallet(keyPair)
     - const agent = new SolanaAgentKit(
-  lastFetched: '2026-12-05T00:31:34.577Z'
+  lastFetched: '2026-12-05T15:03:51.896Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0

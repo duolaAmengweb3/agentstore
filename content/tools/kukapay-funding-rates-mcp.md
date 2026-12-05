@@ -11,10 +11,8 @@ tagline_zh: 'kukapay 跨 CEX 资金费率合并,一张表看套利机会'
 metrics:
   smitheryCalls: 1170
   githubStars: 8
-  pypiMonthly: 57
+  pypiMonthly: 56
   _history:
-    - t: '2026-11-28T14:55:56.551Z'
-      v: 131
     - t: '2026-11-28T23:15:12.708Z'
       v: 131
     - t: '2026-11-29T05:09:28.328Z'
@@ -37,10 +35,12 @@ metrics:
       v: 137
     - t: '2026-12-05T00:31:22.442Z'
       v: 137
-  lastAutoUpdated: '2026-12-05T00:31:22.442Z'
+    - t: '2026-12-05T15:03:35.156Z'
+      v: 136
+  lastAutoUpdated: '2026-12-05T15:03:35.156Z'
   lastPush: '2025-04-21T08:32:58Z'
   archived: false
-  weeklyGrowthPct: 5
+  weeklyGrowthPct: 4
 fetch:
   github: kukapay/funding-rates-mcp
   pypi: funding-rates-mcp
@@ -58,7 +58,7 @@ readme:
     - >-
       Claude Desktop Integration — Runs as an MCP server for interactive
       queries.
-  lastFetched: '2026-12-05T00:31:31.687Z'
+  lastFetched: '2026-12-05T15:03:47.742Z'
 repoInfo:
   language: Python
   license: MIT
