@@ -12,12 +12,10 @@ tagline_en: >-
 tagline_zh: 'Bitget 官方 Agent Hub:9 模块 58 个工具(spot/futures/margin/copy/earn 等)'
 metrics:
   githubStars: 239
-  weeklyGrowthPct: 2
+  weeklyGrowthPct: 1
   lastPush: '2026-06-30T05:59:11Z'
   archived: false
   _history:
-    - t: '2026-11-28T23:15:08.452Z'
-      v: 2350
     - t: '2026-11-29T05:09:24.652Z'
       v: 2360
     - t: '2026-11-29T14:54:52.202Z'
@@ -40,7 +38,9 @@ metrics:
       v: 2390
     - t: '2026-12-05T15:03:29.933Z'
       v: 2390
-  lastAutoUpdated: '2026-12-05T15:03:29.933Z'
+    - t: '2026-12-05T23:44:27.883Z'
+      v: 2390
+  lastAutoUpdated: '2026-12-05T23:44:27.883Z'
 fetch:
   github: BitgetLimited/agent_hub
 readme:
@@ -56,7 +56,7 @@ readme:
       description: Switch a package to a specific published version
     - name: 'install [pkg] [--target ]'
       description: Deploy an already-installed package's skills to your AI tools
-  lastFetched: '2026-12-05T15:03:40.268Z'
+  lastFetched: '2026-12-05T23:44:36.566Z'
 repoInfo:
   language: JavaScript
   license: MIT

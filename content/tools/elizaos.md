@@ -12,11 +12,9 @@ tagline_en: >-
 tagline_zh: '加密自治 agent 第一框架:TS 多 agent 模拟,45+ plugin,超一半新 AI crypto 项目在用'
 metrics:
   npmMonthly: 62513
-  githubStars: 19956
+  githubStars: 19957
   weeklyGrowthPct: 1
   _history:
-    - t: '2026-11-28T23:15:10.068Z'
-      v: 258416
     - t: '2026-11-29T05:09:26.353Z'
       v: 258446
     - t: '2026-11-29T14:54:53.714Z'
@@ -39,8 +37,10 @@ metrics:
       v: 261554
     - t: '2026-12-05T15:03:31.858Z'
       v: 262073
-  lastAutoUpdated: '2026-12-05T15:03:31.858Z'
-  lastPush: '2026-12-05T14:51:51Z'
+    - t: '2026-12-05T23:44:29.677Z'
+      v: 262083
+  lastAutoUpdated: '2026-12-05T23:44:29.677Z'
+  lastPush: '2026-12-05T19:29:37Z'
   archived: false
 fetch:
   github: elizaOS/eliza
@@ -52,7 +52,7 @@ readme:
     on the device; the cloud serves identity, billing and model access. The
     specification covers requirements, Quint models, and the generated contracts
     for the VibeLang and Effect implementation.
-  lastFetched: '2026-12-05T15:03:43.948Z'
+  lastFetched: '2026-12-05T23:44:39.135Z'
 repoInfo:
   language: Java
   license: MIT
@@ -66,7 +66,7 @@ repoInfo:
     - discord
     - eliza
   contributors: 30
-  openIssues: 148
+  openIssues: 162
   archived: false
   createdAt: '2024-07-09T07:55:40Z'
   defaultBranch: develop
