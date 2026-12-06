@@ -17,8 +17,6 @@ metrics:
   lastPush: '2026-08-07T00:00:13Z'
   archived: false
   _history:
-    - t: '2026-11-29T14:54:57.286Z'
-      v: 100
     - t: '2026-11-29T23:37:57.179Z'
       v: 100
     - t: '2026-11-30T05:47:26.076Z'
@@ -41,7 +39,9 @@ metrics:
       v: 100
     - t: '2026-12-06T05:27:19.986Z'
       v: 100
-  lastAutoUpdated: '2026-12-06T05:27:19.986Z'
+    - t: '2026-12-06T15:04:45.208Z'
+      v: 100
+  lastAutoUpdated: '2026-12-06T15:04:45.208Z'
 fetch:
   github: aryankeluskar/polymarket-mcp
 readme:
@@ -63,7 +63,7 @@ readme:
       volume, liquidity, and market health
     - Public Access — No authentication required - uses Polymarket's public APIs
     - Real-time Data — Access to both Gamma Markets API and Data API
-  lastFetched: '2026-12-06T05:27:30.645Z'
+  lastFetched: '2026-12-06T15:04:54.648Z'
 repoInfo:
   language: TypeScript
   license: null

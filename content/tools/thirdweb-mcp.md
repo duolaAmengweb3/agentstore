@@ -11,11 +11,9 @@ tagline_en: >-
   language
 tagline_zh: 'thirdweb 官方 MCP:合约 + 交易 + 分析,自然语言调用'
 metrics:
-  npmMonthly: 206780
+  npmMonthly: 208508
   githubStars: 123
   _history:
-    - t: '2026-11-29T14:54:57.810Z'
-      v: 201545
     - t: '2026-11-29T23:37:57.875Z'
       v: 201545
     - t: '2026-11-30T05:47:26.736Z'
@@ -38,8 +36,10 @@ metrics:
       v: 208010
     - t: '2026-12-06T05:27:20.949Z'
       v: 208010
-  lastAutoUpdated: '2026-12-06T05:27:20.949Z'
-  weeklyGrowthPct: 3
+    - t: '2026-12-06T15:04:45.708Z'
+      v: 209738
+  lastAutoUpdated: '2026-12-06T15:04:45.708Z'
+  weeklyGrowthPct: 4
 fetch:
   npm: thirdweb
 summary_en: >-
