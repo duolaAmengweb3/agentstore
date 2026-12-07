@@ -11,11 +11,9 @@ tagline_zh: 'Chainstack 官方 MCP:多链 RPC + developer portal(EVM + Solana)'
 metrics:
   npmMonthly: 3102
   githubStars: 5
-  lastPush: '2026-12-02T08:53:01Z'
+  lastPush: '2026-12-07T16:20:10Z'
   archived: false
   _history:
-    - t: '2026-11-30T18:06:17.001Z'
-      v: 3152
     - t: '2026-12-01T13:49:50.590Z'
       v: 3152
     - t: '2026-12-02T14:48:02.868Z'
@@ -38,7 +36,9 @@ metrics:
       v: 3152
     - t: '2026-12-07T05:49:16.778Z'
       v: 3152
-  lastAutoUpdated: '2026-12-07T05:49:16.778Z'
+    - t: '2026-12-07T18:13:16.903Z'
+      v: 3152
+  lastAutoUpdated: '2026-12-07T18:13:16.903Z'
   weeklyGrowthPct: 0
 fetch:
   github: chainstacklabs/mcp-server
@@ -50,7 +50,7 @@ readme:
   examples:
     - get mcp.chainstack.com
   installCmd: get mcp.chainstack.com
-  lastFetched: '2026-12-07T05:49:25.898Z'
+  lastFetched: '2026-12-07T18:13:25.928Z'
 repoInfo:
   language: null
   license: MIT
@@ -63,8 +63,8 @@ repoInfo:
     - model-context-protocol
     - rpc
     - web3
-  contributors: 1
-  openIssues: 1
+  contributors: 2
+  openIssues: 0
   archived: false
   createdAt: '2026-04-09T10:07:06Z'
   defaultBranch: main

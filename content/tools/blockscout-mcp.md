@@ -10,13 +10,11 @@ tagline_en: Blockscout official MCP — onchain explorer across 60+ chains
 tagline_zh: 'Blockscout 官方 MCP,60+ 链的链上浏览器'
 metrics:
   smitheryCalls: 17711
-  githubStars: 48
-  weeklyGrowthPct: 2
+  githubStars: 49
+  weeklyGrowthPct: 4
   lastPush: '2026-09-08T03:19:30Z'
   archived: false
   _history:
-    - t: '2026-11-30T18:06:16.116Z'
-      v: 470
     - t: '2026-12-01T13:49:49.420Z'
       v: 470
     - t: '2026-12-02T14:48:01.832Z'
@@ -39,7 +37,9 @@ metrics:
       v: 480
     - t: '2026-12-07T05:49:15.717Z'
       v: 480
-  lastAutoUpdated: '2026-12-07T05:49:15.717Z'
+    - t: '2026-12-07T18:13:16.017Z'
+      v: 490
+  lastAutoUpdated: '2026-12-07T18:13:16.017Z'
 fetch:
   github: blockscout/mcp-server
 readme:
@@ -47,13 +47,13 @@ readme:
     The Model Context Protocol (MCP) is an open protocol designed to allow AI
     agents, IDEs, and automation tools to consume, query, and analyze structured
     data through context-aware APIs.
-  lastFetched: '2026-12-07T05:49:25.306Z'
+  lastFetched: '2026-12-07T18:13:25.317Z'
 repoInfo:
   language: Python
   license: NOASSERTION
   topics: []
   contributors: 5
-  openIssues: 18
+  openIssues: 17
   archived: false
   createdAt: '2025-06-03T21:08:52Z'
   defaultBranch: main

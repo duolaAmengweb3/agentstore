@@ -9,12 +9,10 @@ score: 6.5
 tagline_en: 'KuCoin official Skills — read-only (no orders, cancels, or transfers)'
 tagline_zh: KuCoin 官方 Skills(但只读)— 无法下单 / 撤单 / 转账
 metrics:
-  githubStars: 29
+  githubStars: 28
   lastPush: '2026-03-17T15:34:46Z'
   archived: false
   _history:
-    - t: '2026-11-30T18:06:19.950Z'
-      v: 290
     - t: '2026-12-01T13:49:53.883Z'
       v: 290
     - t: '2026-12-02T14:48:06.373Z'
@@ -37,8 +35,10 @@ metrics:
       v: 290
     - t: '2026-12-07T05:49:19.137Z'
       v: 290
-  lastAutoUpdated: '2026-12-07T05:49:19.137Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-07T18:13:19.399Z'
+      v: 280
+  lastAutoUpdated: '2026-12-07T18:13:19.399Z'
+  weeklyGrowthPct: -3
 fetch:
   github: Kucoin/kucoin-skills-hub
 readme:
@@ -51,7 +51,7 @@ readme:
       npx skills add https://github.com/Kucoin/kucoin-skills-hub --full-depth
       --skill spot
   installCmd: 'npx skills add https://github.com/Kucoin/kucoin-skills-hub --full-depth'
-  lastFetched: '2026-12-07T05:49:29.560Z'
+  lastFetched: '2026-12-07T18:13:30.019Z'
 repoInfo:
   language: null
   license: MIT
