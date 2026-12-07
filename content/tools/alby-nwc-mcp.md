@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-06-20T09:16:43Z'
   archived: true
   _history:
-    - t: '2026-11-30T05:47:20.925Z'
-      v: 150
     - t: '2026-11-30T18:06:15.104Z'
       v: 150
     - t: '2026-12-01T13:49:48.396Z'
@@ -37,13 +35,15 @@ metrics:
       v: 150
     - t: '2026-12-06T23:50:24.646Z'
       v: 150
-  lastAutoUpdated: '2026-12-06T23:50:24.646Z'
+    - t: '2026-12-07T05:49:14.844Z'
+      v: 150
+  lastAutoUpdated: '2026-12-07T05:49:14.844Z'
   weeklyGrowthPct: 0
 fetch:
   github: getalby/nwc-mcp-server
 readme:
   about: Please use Alby MCP instead!
-  lastFetched: '2026-12-06T23:50:32.208Z'
+  lastFetched: '2026-12-07T05:49:23.751Z'
 repoInfo:
   language: TypeScript
   license: null

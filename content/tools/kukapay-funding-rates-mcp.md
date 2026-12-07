@@ -13,8 +13,6 @@ metrics:
   githubStars: 8
   pypiMonthly: 57
   _history:
-    - t: '2026-11-30T05:47:24.893Z'
-      v: 132
     - t: '2026-11-30T18:06:20.642Z'
       v: 133
     - t: '2026-12-01T13:49:54.840Z'
@@ -37,10 +35,12 @@ metrics:
       v: 137
     - t: '2026-12-06T23:50:28.838Z'
       v: 137
-  lastAutoUpdated: '2026-12-06T23:50:28.838Z'
+    - t: '2026-12-07T05:49:20.103Z'
+      v: 137
+  lastAutoUpdated: '2026-12-07T05:49:20.103Z'
   lastPush: '2025-04-21T08:32:58Z'
   archived: false
-  weeklyGrowthPct: 4
+  weeklyGrowthPct: 3
 fetch:
   github: kukapay/funding-rates-mcp
   pypi: funding-rates-mcp
@@ -58,7 +58,7 @@ readme:
     - >-
       Claude Desktop Integration — Runs as an MCP server for interactive
       queries.
-  lastFetched: '2026-12-06T23:50:37.920Z'
+  lastFetched: '2026-12-07T05:49:30.426Z'
 repoInfo:
   language: Python
   license: MIT
