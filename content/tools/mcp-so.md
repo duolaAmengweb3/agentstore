@@ -9,12 +9,10 @@ score: 8
 tagline_en: mcp.so — popular MCP listing platform
 tagline_zh: 'mcp.so:知名 MCP 列表平台'
 metrics:
-  githubStars: 2125
+  githubStars: 2124
   lastPush: '2026-10-25T03:19:27Z'
   archived: false
   _history:
-    - t: '2026-12-01T13:49:55.468Z'
-      v: 21250
     - t: '2026-12-02T14:48:07.996Z'
       v: 21260
     - t: '2026-12-03T19:14:31.427Z'
@@ -37,8 +35,10 @@ metrics:
       v: 21250
     - t: '2026-12-07T18:13:20.724Z'
       v: 21250
-  lastAutoUpdated: '2026-12-07T18:13:20.724Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-08T09:30:19.096Z'
+      v: 21240
+  lastAutoUpdated: '2026-12-08T09:30:19.096Z'
+  weeklyGrowthPct: -0.0
 fetch:
   github: chatmcp/mcp-directory
 readme:
@@ -54,7 +54,7 @@ readme:
   installCmd: |-
     git clone https://github.com/chatmcp/mcp-directory.git
     cd mcp-directory
-  lastFetched: '2026-12-07T18:13:32.142Z'
+  lastFetched: '2026-12-08T09:30:30.818Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
@@ -65,7 +65,7 @@ repoInfo:
     - mcp-servers
     - mcp-servers-directory
   contributors: 2
-  openIssues: 5940
+  openIssues: 5989
   archived: false
   createdAt: '2024-12-06T02:22:42Z'
   defaultBranch: main
