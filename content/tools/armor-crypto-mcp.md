@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-07-29T15:53:53Z'
   archived: false
   _history:
-    - t: '2026-12-02T14:48:00.867Z'
-      v: 1780
     - t: '2026-12-03T19:14:25.104Z'
       v: 1780
     - t: '2026-12-04T12:34:55.120Z'
@@ -38,12 +36,14 @@ metrics:
       v: 1780
     - t: '2026-12-08T09:30:13.219Z'
       v: 1780
-  lastAutoUpdated: '2026-12-08T09:30:13.219Z'
+    - t: '2026-12-08T22:57:39.321Z'
+      v: 1780
+  lastAutoUpdated: '2026-12-08T22:57:39.321Z'
 fetch:
   github: armorwallet/armor-crypto-mcp
 readme:
   about: Alpha Test version 0.1.24
-  lastFetched: '2026-12-08T09:30:22.403Z'
+  lastFetched: '2026-12-08T22:57:48.916Z'
 repoInfo:
   language: Python
   license: GPL-3.0

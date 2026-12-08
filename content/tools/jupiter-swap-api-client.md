@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-08-04T10:21:51Z'
   archived: false
   _history:
-    - t: '2026-12-02T14:48:05.987Z'
-      v: 2040
     - t: '2026-12-03T19:14:29.630Z'
       v: 2040
     - t: '2026-12-04T12:34:59.240Z'
@@ -37,7 +35,9 @@ metrics:
       v: 2040
     - t: '2026-12-08T09:30:17.199Z'
       v: 2040
-  lastAutoUpdated: '2026-12-08T09:30:17.199Z'
+    - t: '2026-12-08T22:57:43.581Z'
+      v: 2040
+  lastAutoUpdated: '2026-12-08T22:57:43.581Z'
   weeklyGrowthPct: 0
 fetch:
   github: jup-ag/jupiter-swap-api-client
@@ -68,7 +68,7 @@ readme:
   installCmd: |-
     [dependencies]
         jupiter-swap-api-client = { git = "https://github.com/jup-ag/jupiter-swap-api-client.git", package = "jupiter-swap-api-client"}
-  lastFetched: '2026-12-08T09:30:28.170Z'
+  lastFetched: '2026-12-08T22:57:54.747Z'
 repoInfo:
   language: Rust
   license: null

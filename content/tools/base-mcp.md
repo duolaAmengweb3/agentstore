@@ -17,8 +17,6 @@ metrics:
   lastPush: '2026-05-13T20:07:50Z'
   archived: true
   _history:
-    - t: '2026-12-02T14:48:01.480Z'
-      v: 8341
     - t: '2026-12-03T19:14:25.711Z'
       v: 8341
     - t: '2026-12-04T12:34:55.658Z'
@@ -41,12 +39,14 @@ metrics:
       v: 8341
     - t: '2026-12-08T09:30:13.775Z'
       v: 8341
-  lastAutoUpdated: '2026-12-08T09:30:13.775Z'
+    - t: '2026-12-08T22:57:40.037Z'
+      v: 8341
+  lastAutoUpdated: '2026-12-08T22:57:40.037Z'
 fetch:
   github: base/base-mcp
 readme:
   about: This repository has been archived and is no longer maintained.
-  lastFetched: '2026-12-08T09:30:23.332Z'
+  lastFetched: '2026-12-08T22:57:49.558Z'
 repoInfo:
   language: TypeScript
   license: MIT

@@ -10,12 +10,10 @@ tagline_en: Lighter (ETH zkRollup perp) official Python SDK — with onchain sig
 tagline_zh: 'Lighter(ETH zkRollup perp)官方 Python SDK,含链上 signer'
 metrics:
   npmMonthly: 287
-  githubStars: 342
-  lastPush: '2026-12-08T03:12:00Z'
+  githubStars: 340
+  lastPush: '2026-12-08T20:47:39Z'
   archived: false
   _history:
-    - t: '2026-12-02T14:48:07.733Z'
-      v: 3697
     - t: '2026-12-03T19:14:31.193Z'
       v: 3697
     - t: '2026-12-04T12:35:00.456Z'
@@ -38,20 +36,22 @@ metrics:
       v: 3707
     - t: '2026-12-08T09:30:18.886Z'
       v: 3707
-  lastAutoUpdated: '2026-12-08T09:30:18.886Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-08T22:57:45.249Z'
+      v: 3687
+  lastAutoUpdated: '2026-12-08T22:57:45.249Z'
+  weeklyGrowthPct: -0.0
 fetch:
   github: elliottech/lighter-python
 readme:
   about: Python SDK for Lighter (zkLighter perpetuals exchange).
   installCmd: 'pip install git+https://github.com/elliottech/zklighter-perps-python.git'
-  lastFetched: '2026-12-08T09:30:30.635Z'
+  lastFetched: '2026-12-08T22:57:57.109Z'
 repoInfo:
   language: Python
   license: Apache-2.0
   topics: []
   contributors: 21
-  openIssues: 63
+  openIssues: 62
   archived: false
   createdAt: '2025-02-03T09:58:17Z'
   defaultBranch: main
