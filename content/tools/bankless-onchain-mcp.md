@@ -10,12 +10,10 @@ tagline_en: Bankless official onchain MCP — portfolio + protocols + governance
 tagline_zh: 'Bankless 官方链上 MCP:portfolio + 协议 + 治理'
 metrics:
   npmMonthly: 2871
-  githubStars: 78
+  githubStars: 79
   lastPush: '2026-05-05T11:48:39Z'
   archived: false
   _history:
-    - t: '2026-12-03T19:14:25.428Z'
-      v: 3651
     - t: '2026-12-04T12:34:55.399Z'
       v: 3651
     - t: '2026-12-05T00:31:18.265Z'
@@ -38,7 +36,9 @@ metrics:
       v: 3651
     - t: '2026-12-08T22:57:39.648Z'
       v: 3651
-  lastAutoUpdated: '2026-12-08T22:57:39.648Z'
+    - t: '2026-12-09T09:08:59.773Z'
+      v: 3661
+  lastAutoUpdated: '2026-12-09T09:08:59.773Z'
   weeklyGrowthPct: 0
 fetch:
   github: Bankless/onchain-mcp
@@ -47,7 +47,7 @@ readme:
     MCP (Model Context Protocol) server for blockchain data interaction through
     the Bankless API.
   installCmd: npm install @bankless/onchain-mcp
-  lastFetched: '2026-12-08T22:57:48.952Z'
+  lastFetched: '2026-12-09T09:09:08.907Z'
 repoInfo:
   language: TypeScript
   license: null
