@@ -526,9 +526,9 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🔷",
     "official": true,
     "metrics": {
-      "npmMonthly": 16725,
+      "npmMonthly": 16226,
       "githubStars": 1368,
-      "weeklyGrowthPct": -4
+      "weeklyGrowthPct": -6
     },
     "score": 9.2,
     "summary": {
@@ -590,7 +590,7 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🦎",
     "official": true,
     "metrics": {
-      "npmMonthly": 3144,
+      "npmMonthly": 3156,
       "githubStars": 221,
       "weeklyGrowthPct": -5
     },
@@ -841,8 +841,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🧬",
     "official": true,
     "metrics": {
-      "npmMonthly": 64470,
-      "githubStars": 19966,
+      "npmMonthly": 64133,
+      "githubStars": 19967,
       "weeklyGrowthPct": 1
     },
     "score": 9.3,
@@ -989,8 +989,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🔵",
     "official": true,
     "metrics": {
-      "githubStars": 11,
-      "weeklyGrowthPct": 0
+      "githubStars": 10,
+      "weeklyGrowthPct": -9
     },
     "score": 8.3,
     "summary": {
@@ -1032,7 +1032,7 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🪿",
     "official": true,
     "metrics": {
-      "githubStars": 57466,
+      "githubStars": 57491,
       "weeklyGrowthPct": 0
     },
     "score": 7.8,
@@ -1119,7 +1119,7 @@ export const toolsFromMarkdown: Tool[] = [
     "official": true,
     "metrics": {
       "npmMonthly": 18883,
-      "githubStars": 1925,
+      "githubStars": 1929,
       "weeklyGrowthPct": 0
     },
     "score": 8.9,
@@ -1183,8 +1183,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🦑",
     "official": true,
     "metrics": {
-      "githubStars": 905,
-      "weeklyGrowthPct": 7
+      "githubStars": 923,
+      "weeklyGrowthPct": 9
     },
     "score": 9.1,
     "summary": {
@@ -1567,7 +1567,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "npmMonthly": 287,
       "githubStars": 340,
-      "weeklyGrowthPct": 0
+      "weeklyGrowthPct": -1
     },
     "score": 6.5,
     "summary": {
@@ -1756,8 +1756,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "⚫",
     "official": true,
     "metrics": {
-      "npmMonthly": 6919,
-      "githubStars": 533,
+      "npmMonthly": 6898,
+      "githubStars": 534,
       "weeklyGrowthPct": 0
     },
     "score": 8.9,
@@ -1798,7 +1798,7 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🦞",
     "official": false,
     "metrics": {
-      "githubStars": 395893,
+      "githubStars": 395945,
       "weeklyGrowthPct": 0
     },
     "score": 7.2,
@@ -1862,9 +1862,9 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "👻",
     "official": true,
     "metrics": {
-      "npmMonthly": 76937,
+      "npmMonthly": 77598,
       "githubStars": 89,
-      "weeklyGrowthPct": -2
+      "weeklyGrowthPct": -1
     },
     "score": 9,
     "summary": {
@@ -2009,9 +2009,9 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🟣",
     "official": true,
     "metrics": {
-      "npmMonthly": 4466,
+      "npmMonthly": 4650,
       "githubStars": 1780,
-      "weeklyGrowthPct": 0
+      "weeklyGrowthPct": 1
     },
     "score": 9.1,
     "summary": {
@@ -2075,9 +2075,9 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🔶",
     "official": true,
     "metrics": {
-      "npmMonthly": 218340,
+      "npmMonthly": 224521,
       "githubStars": 123,
-      "weeklyGrowthPct": 7
+      "weeklyGrowthPct": 10
     },
     "score": 8,
     "summary": {
@@ -2098,8 +2098,8 @@ export const toolsFromMarkdown: Tool[] = [
     "official": false,
     "metrics": {
       "smitheryCalls": 2065,
-      "githubStars": 5394,
-      "weeklyGrowthPct": 0
+      "githubStars": 5398,
+      "weeklyGrowthPct": 1
     },
     "score": 8.7,
     "summary": {
@@ -2184,7 +2184,7 @@ export const toolsFromMarkdown: Tool[] = [
     "official": false,
     "metrics": {
       "githubStars": 173,
-      "weeklyGrowthPct": 1
+      "weeklyGrowthPct": 0
     },
     "score": 8,
     "summary": {
