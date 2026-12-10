@@ -13,11 +13,9 @@ tagline_zh: '社区最全的币安 MCP:478+ 个 endpoint 覆盖现货 / margin /
 metrics:
   githubStars: 40
   weeklyGrowthPct: 0
-  lastPush: '2026-12-06T06:31:33Z'
+  lastPush: '2026-12-10T09:46:58Z'
   archived: false
   _history:
-    - t: '2026-12-05T00:31:18.353Z'
-      v: 400
     - t: '2026-12-05T15:03:27.974Z'
       v: 400
     - t: '2026-12-05T23:44:27.244Z'
@@ -40,38 +38,35 @@ metrics:
       v: 400
     - t: '2026-12-10T02:11:36.718Z'
       v: 400
-  lastAutoUpdated: '2026-12-10T02:11:36.718Z'
+    - t: '2026-12-10T21:50:44.031Z'
+      v: 400
+  lastAutoUpdated: '2026-12-10T21:50:44.031Z'
 fetch:
   github: nirholas/Binance-MCP
 readme:
   about: >-
-    The most comprehensive Model Context Protocol server for Binance — 478+
-    tools covering the entire Binance.com API
-  installCmd: |-
-    # Clone the repository
-    git clone https://github.com/nirholas/Binance-MCP.git
-    cd Binance-MCP
-
-    # Install dependencies
-    npm install
-
-    # Build the project
-    npm run build
-  lastFetched: '2026-12-10T02:11:46.005Z'
+    Binance MCP Server is an unofficial Model Context Protocol server that gives
+    Claude, Cursor, ChatGPT and other AI agents 195 tools for the Binance.com
+    API: spot trading, market data, wallet, staking, Simple Earn, sub-accounts,
+    portfolio margin, mining, NFT, Pay and more.
+  installCmd: >-
+    BINANCE_API_KEY=... BINANCE_API_SECRET=... npx -y
+    @nirholas/binance-mcp-server
+  lastFetched: '2026-12-10T21:50:54.130Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
   topics:
+    - ai-agents
+    - ai-trading
     - binance
+    - binance-api
     - claude-code-plugin
     - crypto
-    - exchange
-    - mcp-server
-    - model-context-protocol
-    - trading
-    - typescript
+    - crypto-exchange
+    - crypto-trading
   contributors: 4
-  openIssues: 2
+  openIssues: 1
   archived: false
   createdAt: '2026-01-20T12:14:36Z'
   defaultBranch: main

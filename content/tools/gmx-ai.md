@@ -13,11 +13,9 @@ tagline_zh: 'GMX 官方 agent skills:开合约(100x)/ LP / swap / 查持仓,支�
 metrics:
   githubStars: 10
   weeklyGrowthPct: -9
-  lastPush: '2026-11-27T10:07:44Z'
+  lastPush: '2026-12-10T10:12:03Z'
   archived: false
   _history:
-    - t: '2026-12-05T00:31:21.006Z'
-      v: 110
     - t: '2026-12-05T15:03:32.448Z'
       v: 110
     - t: '2026-12-05T23:44:30.670Z'
@@ -40,7 +38,9 @@ metrics:
       v: 110
     - t: '2026-12-10T02:11:39.647Z'
       v: 100
-  lastAutoUpdated: '2026-12-10T02:11:39.647Z'
+    - t: '2026-12-10T21:50:47.820Z'
+      v: 100
+  lastAutoUpdated: '2026-12-10T21:50:47.820Z'
 fetch:
   github: gmx-io/gmx-ai
 readme:
@@ -50,7 +50,7 @@ readme:
   installCmd: |-
     /plugin marketplace add gmx-io/gmx-ai
     /plugin install gmx-io@gmx-ai
-  lastFetched: '2026-12-10T02:11:50.693Z'
+  lastFetched: '2026-12-10T21:50:58.770Z'
 repoInfo:
   language: null
   license: MIT
@@ -62,7 +62,7 @@ repoInfo:
     - gmx
     - liquidity
     - trading
-  contributors: 2
+  contributors: 3
   openIssues: 1
   archived: false
   createdAt: '2026-03-04T09:28:08Z'

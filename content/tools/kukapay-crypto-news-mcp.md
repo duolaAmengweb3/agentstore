@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-12-10T10:47:52Z'
   archived: false
   _history:
-    - t: '2026-12-05T00:31:21.952Z'
-      v: 150
     - t: '2026-12-05T15:03:34.685Z'
       v: 150
     - t: '2026-12-05T23:44:31.638Z'
@@ -37,7 +35,9 @@ metrics:
       v: 150
     - t: '2026-12-10T02:11:40.975Z'
       v: 150
-  lastAutoUpdated: '2026-12-10T02:11:40.975Z'
+    - t: '2026-12-10T21:50:48.933Z'
+      v: 150
+  lastAutoUpdated: '2026-12-10T21:50:48.933Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/crypto-news-mcp
@@ -55,7 +55,7 @@ readme:
     - >-
       Prompt — News Summary - Generate a prompt to summarize news for a given
       cryptocurrency or topic.
-  lastFetched: '2026-12-10T02:11:52.863Z'
+  lastFetched: '2026-12-10T21:51:01.067Z'
 repoInfo:
   language: Python
   license: MIT

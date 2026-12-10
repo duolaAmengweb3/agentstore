@@ -11,13 +11,11 @@ tagline_en: >-
   AI-native CLI
 tagline_zh: 'Rust 单文件二进制,内置 MCP,NDJSON 输出 — 首个真正 AI-native 的 CLI'
 metrics:
-  githubStars: 923
-  weeklyGrowthPct: 9
-  lastPush: '2026-10-29T10:32:10Z'
+  githubStars: 936
+  weeklyGrowthPct: 10
+  lastPush: '2026-12-10T18:19:47Z'
   archived: false
   _history:
-    - t: '2026-12-05T00:31:21.676Z'
-      v: 8480
     - t: '2026-12-05T15:03:33.287Z'
       v: 8490
     - t: '2026-12-05T23:44:31.347Z'
@@ -40,68 +38,35 @@ metrics:
       v: 9050
     - t: '2026-12-10T02:11:40.579Z'
       v: 9230
-  lastAutoUpdated: '2026-12-10T02:11:40.579Z'
+    - t: '2026-12-10T21:50:48.640Z'
+      v: 9360
+  lastAutoUpdated: '2026-12-10T21:50:48.640Z'
 fetch:
   github: krakenfx/kraken-cli
 readme:
   about: >-
-    Trade on Kraken from your terminal, or let your AI agent trade for you. One
-    install covers crypto, tokenized U.S. stocks and ETFs (for non-U.S.
-    customers), forex, and futures. Every command can answer in JSON. A built-in
-    MCP server connects the CLI to Claude, Cursor, Codex and other agents, and
-    paper trading runs on live prices with no account.
-  modules:
-    - name: market
-      count: 11
-      description: 'No · Ticker, orderbook, OHLC, trades, spreads, asset info, tape library'
-    - name: account
-      count: 18
-      description: 'Yes · Balances, orders, trades, ledgers, positions, exports'
-    - name: trade
-      count: 9
-      description: 'Yes · Order placement, amendment, cancellation (spot, xStocks, forex)'
-    - name: funding
-      count: 10
-      description: 'Yes · Deposits, withdrawals, wallet transfers'
-    - name: earn
-      count: 6
-      description: Yes · Staking strategies and allocations
-    - name: subaccount
-      count: 2
-      description: 'Yes · Create subaccounts, transfer between accounts'
-    - name: futures
-      count: 39
-      description: Mixed · Futures market data and trading
-    - name: futures-paper
-      count: 17
-      description: No · Futures paper trading simulation with live prices
-    - name: futures-ws
-      count: 9
-      description: Mixed · Futures WebSocket streaming
-    - name: websocket
-      count: 17
-      description: Mixed · Spot WebSocket v2 streaming and request/response
-    - name: paper
-      count: 17
-      description: >-
-        No · Spot paper trading simulation with live prices, P&L explanation,
-        and the Autoresearch Lab
-    - name: workspace
-      count: 25
-      description: >-
-        No · Strategy workspaces, recorded sessions, recipes, and extension
-        scaffolds: per-strategy ledgers, session windows, decision logs,
-        reports, promotion
-    - name: feedback
-      count: 1
-      description: No · Product feedback upload to Kraken
-    - name: auth
-      count: 6
-      description: Mixed · OAuth browser sign-in and credential management
-    - name: utility
-      count: 1
-      description: No · Interactive setup (the REPL is the kraken-shell binary)
-  lastFetched: '2026-12-10T02:11:52.145Z'
+    Trade Kraken from your terminal or connect it to Grok Bot, Claude, Cursor,
+    and Codex. One install covers crypto, xStocks\*, forex, and futures with
+    built-in MCP, structured JSON output, and live-price paper trading that
+    needs no account.
+  examples:
+    - kraken ticker BTCUSD
+    - kraken orderbook BTCUSD --count 10
+    - PAPER_FEE_RATE=0.004
+    - export KRAKEN_WORKSPACE=sandbox
+    - kraken paper buy BTCUSD 0.01
+    - kraken workspace status
+    - unset KRAKEN_WORKSPACE
+    - '}'
+  installCmd: >-
+    curl --proto '=https' --tlsv1.2 -LsSf
+    https://github.com/krakenfx/kraken-cli/releases/latest/download/kraken-cli-installer.sh
+    | sh
+
+    source "$HOME/.cargo/env"
+
+    kraken ticker BTCUSD
+  lastFetched: '2026-12-10T21:51:00.401Z'
 repoInfo:
   language: Rust
   license: MIT
