@@ -9,12 +9,10 @@ score: 7.8
 tagline_en: 'Pyth Hermes price feeds MCP — 1,930+ feeds + TWAP + history'
 tagline_zh: 'Pyth Hermes 价格源 MCP:1930+ 源 + TWAP + 历史'
 metrics:
-  githubStars: 5
+  githubStars: 6
   lastPush: '2025-10-15T15:25:30Z'
   archived: false
   _history:
-    - t: '2026-12-05T15:03:37.132Z'
-      v: 50
     - t: '2026-12-05T23:44:34.037Z'
       v: 50
     - t: '2026-12-06T05:27:20.374Z'
@@ -37,8 +35,10 @@ metrics:
       v: 50
     - t: '2026-12-10T21:50:51.721Z'
       v: 50
-  lastAutoUpdated: '2026-12-10T21:50:51.721Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-11T13:17:49.728Z'
+      v: 60
+  lastAutoUpdated: '2026-12-11T13:17:49.728Z'
+  weeklyGrowthPct: 20
 fetch:
   github: itsOmSarraf/pyth-network-mcp
 readme:
@@ -46,7 +46,7 @@ readme:
     An MCP server that provides real-time access to Pyth Network's decentralized
     oracle price feeds via the Hermes API, optimized for seamless integration
     into AI agents and autonomous systems.
-  lastFetched: '2026-12-10T21:51:05.095Z'
+  lastFetched: '2026-12-11T13:18:02.254Z'
 repoInfo:
   language: Python
   license: MIT
