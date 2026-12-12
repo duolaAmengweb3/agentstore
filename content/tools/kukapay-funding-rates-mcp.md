@@ -11,10 +11,8 @@ tagline_zh: 'kukapay 跨 CEX 资金费率合并,一张表看套利机会'
 metrics:
   smitheryCalls: 1170
   githubStars: 8
-  pypiMonthly: 54
+  pypiMonthly: 55
   _history:
-    - t: '2026-12-05T23:44:32.127Z'
-      v: 136
     - t: '2026-12-06T05:27:18.469Z'
       v: 137
     - t: '2026-12-06T15:04:43.691Z'
@@ -37,7 +35,9 @@ metrics:
       v: 139
     - t: '2026-12-11T13:17:47.680Z'
       v: 134
-  lastAutoUpdated: '2026-12-11T13:17:47.680Z'
+    - t: '2026-12-12T09:04:15.829Z'
+      v: 135
+  lastAutoUpdated: '2026-12-12T09:04:15.829Z'
   lastPush: '2025-04-21T08:32:58Z'
   archived: false
   weeklyGrowthPct: -1
@@ -58,7 +58,7 @@ readme:
     - >-
       Claude Desktop Integration — Runs as an MCP server for interactive
       queries.
-  lastFetched: '2026-12-11T13:17:58.849Z'
+  lastFetched: '2026-12-12T09:04:26.838Z'
 repoInfo:
   language: Python
   license: MIT
