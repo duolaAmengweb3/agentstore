@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-05-31T08:00:16Z'
   archived: false
   _history:
-    - t: '2026-12-06T15:04:43.439Z'
-      v: 300
     - t: '2026-12-06T23:50:28.503Z'
       v: 300
     - t: '2026-12-07T05:49:19.838Z'
@@ -38,7 +36,9 @@ metrics:
       v: 300
     - t: '2026-12-13T03:45:57.376Z'
       v: 300
-  lastAutoUpdated: '2026-12-13T03:45:57.376Z'
+    - t: '2026-12-13T20:46:30.197Z'
+      v: 300
+  lastAutoUpdated: '2026-12-13T20:46:30.197Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/hyperliquid-info-mcp
@@ -65,7 +65,7 @@ readme:
     - >-
       get_user_order_by_oid & get_user_order_by_cloid — Retrieve specific order
       details by order ID or client order ID.
-  lastFetched: '2026-12-13T03:46:07.918Z'
+  lastFetched: '2026-12-13T20:46:39.741Z'
 repoInfo:
   language: Python
   license: MIT
