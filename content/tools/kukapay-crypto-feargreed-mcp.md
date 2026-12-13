@@ -9,12 +9,10 @@ score: 7.1
 tagline_en: Alt.me fear & greed index interface — 53 stars
 tagline_zh: 'Alt.me 恐惧贪婪指数接口,53 star'
 metrics:
-  githubStars: 52
+  githubStars: 53
   lastPush: '2025-05-10T14:16:11Z'
   archived: false
   _history:
-    - t: '2026-12-06T05:27:17.582Z'
-      v: 520
     - t: '2026-12-06T15:04:42.861Z'
       v: 520
     - t: '2026-12-06T23:50:27.952Z'
@@ -37,8 +35,10 @@ metrics:
       v: 520
     - t: '2026-12-12T09:04:14.945Z'
       v: 520
-  lastAutoUpdated: '2026-12-12T09:04:14.945Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-13T03:45:56.559Z'
+      v: 530
+  lastAutoUpdated: '2026-12-13T03:45:56.559Z'
+  weeklyGrowthPct: 2
 fetch:
   github: kukapay/crypto-feargreed-mcp
 readme:
@@ -61,7 +61,7 @@ readme:
     - >-
       Prompt Generation — Provides a prompt template for interpreting index
       values.
-  lastFetched: '2026-12-12T09:04:26.119Z'
+  lastFetched: '2026-12-13T03:46:06.992Z'
 repoInfo:
   language: Python
   license: MIT
