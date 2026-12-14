@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-12-11T18:48:51Z'
   archived: false
   _history:
-    - t: '2026-12-06T23:50:26.015Z'
-      v: 250
     - t: '2026-12-07T05:49:16.808Z'
       v: 250
     - t: '2026-12-07T18:13:16.898Z'
@@ -37,7 +35,9 @@ metrics:
       v: 250
     - t: '2026-12-13T20:46:27.020Z'
       v: 250
-  lastAutoUpdated: '2026-12-13T20:46:27.020Z'
+    - t: '2026-12-14T12:01:29.694Z'
+      v: 250
+  lastAutoUpdated: '2026-12-14T12:01:29.694Z'
   weeklyGrowthPct: 0
 fetch:
   github: Codex-Data/codex-mcp
@@ -55,7 +55,7 @@ readme:
 
     # Build the project
     pnpm build
-  lastFetched: '2026-12-13T20:46:35.762Z'
+  lastFetched: '2026-12-14T12:01:40.727Z'
 repoInfo:
   language: TypeScript
   license: null

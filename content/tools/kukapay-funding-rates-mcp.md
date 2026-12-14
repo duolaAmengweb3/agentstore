@@ -13,8 +13,6 @@ metrics:
   githubStars: 8
   pypiMonthly: 50
   _history:
-    - t: '2026-12-06T23:50:28.838Z'
-      v: 137
     - t: '2026-12-07T05:49:20.103Z'
       v: 137
     - t: '2026-12-07T18:13:20.244Z'
@@ -37,7 +35,9 @@ metrics:
       v: 130
     - t: '2026-12-13T20:46:30.320Z'
       v: 130
-  lastAutoUpdated: '2026-12-13T20:46:30.320Z'
+    - t: '2026-12-14T12:01:34.204Z'
+      v: 130
+  lastAutoUpdated: '2026-12-14T12:01:34.204Z'
   lastPush: '2025-04-21T08:32:58Z'
   archived: false
   weeklyGrowthPct: -5
@@ -58,7 +58,7 @@ readme:
     - >-
       Claude Desktop Integration — Runs as an MCP server for interactive
       queries.
-  lastFetched: '2026-12-13T20:46:39.464Z'
+  lastFetched: '2026-12-14T12:01:44.972Z'
 repoInfo:
   language: Python
   license: MIT

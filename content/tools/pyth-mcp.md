@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-10-15T15:25:30Z'
   archived: false
   _history:
-    - t: '2026-12-06T23:50:30.574Z'
-      v: 50
     - t: '2026-12-07T05:49:22.237Z'
       v: 50
     - t: '2026-12-07T18:13:22.087Z'
@@ -37,7 +35,9 @@ metrics:
       v: 60
     - t: '2026-12-13T20:46:31.914Z'
       v: 60
-  lastAutoUpdated: '2026-12-13T20:46:31.914Z'
+    - t: '2026-12-14T12:01:36.405Z'
+      v: 60
+  lastAutoUpdated: '2026-12-14T12:01:36.405Z'
   weeklyGrowthPct: 20
 fetch:
   github: itsOmSarraf/pyth-network-mcp
@@ -46,7 +46,7 @@ readme:
     An MCP server that provides real-time access to Pyth Network's decentralized
     oracle price feeds via the Hermes API, optimized for seamless integration
     into AI agents and autonomous systems.
-  lastFetched: '2026-12-13T20:46:42.229Z'
+  lastFetched: '2026-12-14T12:01:48.315Z'
 repoInfo:
   language: Python
   license: MIT
