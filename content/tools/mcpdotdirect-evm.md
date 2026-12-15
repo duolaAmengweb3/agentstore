@@ -11,12 +11,10 @@ tagline_zh: '通用 EVM MCP:任意 EVM 链 + 任意钱包 + ERC-20 + 签名,374 
 metrics:
   npmMonthly: 8921
   githubStars: 380
-  weeklyGrowthPct: -0.0
+  weeklyGrowthPct: 0
   lastPush: '2026-12-11T18:49:40Z'
   archived: false
   _history:
-    - t: '2026-12-07T05:49:20.865Z'
-      v: 12731
     - t: '2026-12-07T18:13:21.050Z'
       v: 12731
     - t: '2026-12-08T09:30:19.472Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2026-12-14T12:01:35.023Z'
       v: 12721
-  lastAutoUpdated: '2026-12-14T12:01:35.023Z'
+    - t: '2026-12-15T13:37:55.936Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-15T13:37:55.936Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -82,7 +82,7 @@ readme:
       description: Get latest block data · network
     - name: get_transaction
       description: 'Get transaction details · txHash, network'
-  lastFetched: '2026-12-14T12:01:46.550Z'
+  lastFetched: '2026-12-15T13:38:07.762Z'
 repoInfo:
   language: TypeScript
   license: MIT

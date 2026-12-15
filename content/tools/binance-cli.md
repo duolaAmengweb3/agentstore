@@ -9,12 +9,10 @@ score: 6.9
 tagline_en: Binance official traditional CLI — 23 modules but not agent-native
 tagline_zh: '币安官方传统 CLI,23 模块但不是 agent 原生(输出非 machine-first)'
 metrics:
-  githubStars: 75
+  githubStars: 76
   lastPush: '2026-11-18T12:21:25Z'
   archived: false
   _history:
-    - t: '2026-12-07T05:49:15.188Z'
-      v: 750
     - t: '2026-12-07T18:13:15.442Z'
       v: 750
     - t: '2026-12-08T09:30:13.594Z'
@@ -37,14 +35,16 @@ metrics:
       v: 750
     - t: '2026-12-14T12:01:28.227Z'
       v: 750
-  lastAutoUpdated: '2026-12-14T12:01:28.227Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-15T13:37:49.500Z'
+      v: 760
+  lastAutoUpdated: '2026-12-15T13:37:49.500Z'
+  weeklyGrowthPct: 1
 fetch:
   github: binance/binance-cli
 readme:
   about: A simple CLI that interacts with the Binance API
   installCmd: npm uninstall -g @binance/binance-cli
-  lastFetched: '2026-12-14T12:01:38.844Z'
+  lastFetched: '2026-12-15T13:37:59.328Z'
 repoInfo:
   language: Rust
   license: null
