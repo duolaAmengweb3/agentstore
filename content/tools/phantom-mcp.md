@@ -13,10 +13,8 @@ tagline_zh: 'Phantom 官方 MCP(2026-02 发布):Solana + EVM + Bitcoin + Sui 非
 metrics:
   npmMonthly: 86280
   githubStars: 89
-  weeklyGrowthPct: 11
+  weeklyGrowthPct: 12
   _history:
-    - t: '2026-12-07T18:13:21.702Z'
-      v: 78582
     - t: '2026-12-08T09:30:20.247Z'
       v: 78582
     - t: '2026-12-08T22:57:46.458Z'
@@ -39,7 +37,9 @@ metrics:
       v: 86798
     - t: '2026-12-15T13:37:56.675Z'
       v: 87170
-  lastAutoUpdated: '2026-12-15T13:37:56.675Z'
+    - t: '2026-12-16T08:18:40.702Z'
+      v: 87170
+  lastAutoUpdated: '2026-12-16T08:18:40.702Z'
 fetch:
   npm: '@phantom/mcp-server'
 summary_en: >-
