@@ -209,7 +209,7 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🟡",
     "official": true,
     "metrics": {
-      "githubStars": 1251,
+      "githubStars": 1252,
       "weeklyGrowthPct": 1
     },
     "score": 8.7,
@@ -528,7 +528,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "npmMonthly": 18977,
       "githubStars": 1376,
-      "weeklyGrowthPct": 8
+      "weeklyGrowthPct": 9
     },
     "score": 9.2,
     "summary": {
@@ -990,7 +990,7 @@ export const toolsFromMarkdown: Tool[] = [
     "official": true,
     "metrics": {
       "githubStars": 10,
-      "weeklyGrowthPct": -9
+      "weeklyGrowthPct": 0
     },
     "score": 8.3,
     "summary": {
@@ -1032,8 +1032,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🪿",
     "official": true,
     "metrics": {
-      "githubStars": 57761,
-      "weeklyGrowthPct": 1
+      "githubStars": 57776,
+      "weeklyGrowthPct": 0
     },
     "score": 7.8,
     "summary": {
@@ -1183,8 +1183,8 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🦑",
     "official": true,
     "metrics": {
-      "githubStars": 1042,
-      "weeklyGrowthPct": 15
+      "githubStars": 1046,
+      "weeklyGrowthPct": 13
     },
     "score": 9.1,
     "summary": {
@@ -1396,7 +1396,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "smitheryCalls": 1170,
       "githubStars": 8,
-      "weeklyGrowthPct": -6
+      "weeklyGrowthPct": -3
     },
     "score": 7.5,
     "summary": {
@@ -1798,7 +1798,7 @@ export const toolsFromMarkdown: Tool[] = [
     "icon": "🦞",
     "official": false,
     "metrics": {
-      "githubStars": 396309,
+      "githubStars": 396329,
       "weeklyGrowthPct": 0
     },
     "score": 7.2,
@@ -1864,7 +1864,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "npmMonthly": 85664,
       "githubStars": 89,
-      "weeklyGrowthPct": 11
+      "weeklyGrowthPct": 10
     },
     "score": 9,
     "summary": {
@@ -2011,7 +2011,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "npmMonthly": 5832,
       "githubStars": 1785,
-      "weeklyGrowthPct": 6
+      "weeklyGrowthPct": 5
     },
     "score": 9.1,
     "summary": {
@@ -2077,7 +2077,7 @@ export const toolsFromMarkdown: Tool[] = [
     "metrics": {
       "npmMonthly": 266854,
       "githubStars": 123,
-      "weeklyGrowthPct": 22
+      "weeklyGrowthPct": 19
     },
     "score": 8,
     "summary": {

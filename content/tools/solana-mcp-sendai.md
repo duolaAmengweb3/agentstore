@@ -15,8 +15,6 @@ metrics:
   lastPush: '2025-05-20T18:49:30Z'
   archived: false
   _history:
-    - t: '2026-12-08T22:57:47.390Z'
-      v: 14153
     - t: '2026-12-09T09:09:07.388Z'
       v: 14153
     - t: '2026-12-10T02:11:44.148Z'
@@ -39,7 +37,9 @@ metrics:
       v: 14153
     - t: '2026-12-16T20:41:57.816Z'
       v: 14153
-  lastAutoUpdated: '2026-12-16T20:41:57.816Z'
+    - t: '2026-12-17T04:21:29.565Z'
+      v: 14153
+  lastAutoUpdated: '2026-12-17T04:21:29.565Z'
 fetch:
   github: sendaifun/solana-mcp
 readme:
@@ -52,7 +52,7 @@ readme:
     - Execute transactions
     - Query account information
     - Manage Solana wallets
-  lastFetched: '2026-12-16T20:42:11.011Z'
+  lastFetched: '2026-12-17T04:21:42.106Z'
 repoInfo:
   language: Shell
   license: Apache-2.0

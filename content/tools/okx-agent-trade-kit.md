@@ -13,8 +13,6 @@ metrics:
   githubStars: 541
   weeklyGrowthPct: 3
   _history:
-    - t: '2026-12-08T22:57:46.238Z'
-      v: 12229
     - t: '2026-12-09T09:09:06.039Z'
       v: 12249
     - t: '2026-12-10T02:11:43.028Z'
@@ -37,8 +35,10 @@ metrics:
       v: 12251
     - t: '2026-12-16T20:41:56.687Z'
       v: 12610
-  lastAutoUpdated: '2026-12-16T20:41:56.687Z'
-  lastPush: '2026-12-14T06:26:01Z'
+    - t: '2026-12-17T04:21:28.573Z'
+      v: 12610
+  lastAutoUpdated: '2026-12-17T04:21:28.573Z'
+  lastPush: '2026-12-17T03:49:45Z'
   archived: false
 fetch:
   github: okx/agent-trade-kit
@@ -155,7 +155,7 @@ readme:
 
     okx-trade-mcp setup --client vscode          # writes .mcp.json in current
     directory
-  lastFetched: '2026-12-16T20:42:09.541Z'
+  lastFetched: '2026-12-17T04:21:40.832Z'
 repoInfo:
   language: TypeScript
   license: MIT
