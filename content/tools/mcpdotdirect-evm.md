@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-12-11T18:49:40Z'
   archived: false
   _history:
-    - t: '2026-12-10T02:11:42.543Z'
-      v: 12711
     - t: '2026-12-10T21:50:50.436Z'
       v: 12711
     - t: '2026-12-11T13:17:48.561Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2026-12-17T12:14:53.719Z'
       v: 12721
-  lastAutoUpdated: '2026-12-17T12:14:53.719Z'
+    - t: '2026-12-17T21:43:38.859Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-17T21:43:38.859Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -82,7 +82,7 @@ readme:
       description: Get latest block data · network
     - name: get_transaction
       description: 'Get transaction details · txHash, network'
-  lastFetched: '2026-12-17T12:15:06.352Z'
+  lastFetched: '2026-12-17T21:43:50.180Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -94,7 +94,7 @@ repoInfo:
     - mcp
     - mcp-server
   contributors: 11
-  openIssues: 24
+  openIssues: 27
   archived: false
   createdAt: '2025-03-08T23:00:04Z'
   defaultBranch: main

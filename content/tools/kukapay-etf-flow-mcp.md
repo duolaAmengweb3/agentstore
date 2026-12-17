@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-04-25T12:12:19Z'
   archived: false
   _history:
-    - t: '2026-12-10T02:11:40.917Z'
-      v: 90
     - t: '2026-12-10T21:50:48.975Z'
       v: 90
     - t: '2026-12-11T13:17:47.000Z'
@@ -37,7 +35,9 @@ metrics:
       v: 90
     - t: '2026-12-17T12:14:51.989Z'
       v: 90
-  lastAutoUpdated: '2026-12-17T12:14:51.989Z'
+    - t: '2026-12-17T21:43:37.353Z'
+      v: 90
+  lastAutoUpdated: '2026-12-17T21:43:37.353Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/etf-flow-mcp
@@ -58,7 +58,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/etf-flow-mcp.git
        cd etf-flow-mcp
-  lastFetched: '2026-12-17T12:15:04.561Z'
+  lastFetched: '2026-12-17T21:43:48.665Z'
 repoInfo:
   language: Python
   license: MIT

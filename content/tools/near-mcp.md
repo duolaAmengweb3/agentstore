@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-05-04T07:32:50Z'
   archived: false
   _history:
-    - t: '2026-12-10T02:11:42.858Z'
-      v: 320
     - t: '2026-12-10T21:50:50.781Z'
       v: 320
     - t: '2026-12-11T13:17:48.916Z'
@@ -37,7 +35,9 @@ metrics:
       v: 320
     - t: '2026-12-17T12:14:54.086Z'
       v: 320
-  lastAutoUpdated: '2026-12-17T12:14:54.086Z'
+    - t: '2026-12-17T21:43:39.206Z'
+      v: 320
+  lastAutoUpdated: '2026-12-17T21:43:39.206Z'
   weeklyGrowthPct: 0
 fetch:
   github: nearai/near-mcp
@@ -55,7 +55,7 @@ readme:
     npm install -g @anthropic-ai/claude-code
     claude mcp add near-mcp npx @nearai/near-mcp@latest run
     claude
-  lastFetched: '2026-12-17T12:15:06.723Z'
+  lastFetched: '2026-12-17T21:43:50.545Z'
 repoInfo:
   language: TypeScript
   license: MIT
