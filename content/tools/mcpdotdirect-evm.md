@@ -12,11 +12,9 @@ metrics:
   npmMonthly: 8921
   githubStars: 380
   weeklyGrowthPct: 0
-  lastPush: '2026-12-18T08:35:49Z'
+  lastPush: '2026-12-18T16:28:59Z'
   archived: false
   _history:
-    - t: '2026-12-12T09:04:16.717Z'
-      v: 12711
     - t: '2026-12-13T03:45:58.367Z'
       v: 12721
     - t: '2026-12-13T20:46:30.989Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2026-12-18T11:53:32.604Z'
       v: 12721
-  lastAutoUpdated: '2026-12-18T11:53:32.604Z'
+    - t: '2026-12-18T17:16:47.117Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-18T17:16:47.117Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -51,7 +51,7 @@ readme:
     a Foundry signer, or a Safe's owners. The server needs no key of yours, so
     every payment waits for your approval, and you should check what your wallet
     shows before you approve.
-  lastFetched: '2026-12-18T11:53:44.628Z'
+  lastFetched: '2026-12-18T17:16:59.191Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -63,7 +63,7 @@ repoInfo:
     - mcp
     - mcp-server
   contributors: 12
-  openIssues: 8
+  openIssues: 10
   archived: false
   createdAt: '2025-03-08T23:00:04Z'
   defaultBranch: main

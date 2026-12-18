@@ -9,13 +9,11 @@ score: 7.2
 tagline_en: OpenClaw — open-source agent runtime (open-source counterpart to Claude Code)
 tagline_zh: 'OpenClaw:开源 agent runtime(Claude Code 的开源对标)'
 metrics:
-  githubStars: 396390
+  githubStars: 396402
   weeklyGrowthPct: 0
-  lastPush: '2026-12-18T11:53:21Z'
+  lastPush: '2026-12-18T17:15:22Z'
   archived: false
   _history:
-    - t: '2026-12-12T09:04:17.057Z'
-      v: 3960320
     - t: '2026-12-13T03:45:58.692Z'
       v: 3960810
     - t: '2026-12-13T20:46:31.244Z'
@@ -38,7 +36,9 @@ metrics:
       v: 3963740
     - t: '2026-12-18T11:53:32.891Z'
       v: 3963900
-  lastAutoUpdated: '2026-12-18T11:53:32.891Z'
+    - t: '2026-12-18T17:16:47.422Z'
+      v: 3964020
+  lastAutoUpdated: '2026-12-18T17:16:47.422Z'
 fetch:
   github: OpenClaw/openclaw
 readme:
@@ -55,7 +55,7 @@ readme:
   installCmd: |-
     # macOS / Linux / WSL2
     curl -fsSL https://openclaw.ai/install.sh | bash
-  lastFetched: '2026-12-18T11:53:45.701Z'
+  lastFetched: '2026-12-18T17:17:00.533Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -68,7 +68,7 @@ repoInfo:
     - own-your-data
     - personal
   contributors: 390
-  openIssues: 10560
+  openIssues: 10613
   archived: false
   createdAt: '2025-11-24T10:16:47Z'
   defaultBranch: main

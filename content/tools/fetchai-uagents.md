@@ -12,12 +12,10 @@ tagline_en: >-
 tagline_zh: 'Fetch.ai uAgents:Python 自治 agent + 链上身份 + Almanac 合约注册'
 metrics:
   npmMonthly: 4231
-  githubStars: 1643
+  githubStars: 1644
   lastPush: '2026-12-17T14:53:02Z'
   archived: false
   _history:
-    - t: '2026-12-12T09:04:13.616Z'
-      v: 20721
     - t: '2026-12-13T03:45:55.376Z'
       v: 20701
     - t: '2026-12-13T20:46:28.539Z'
@@ -40,7 +38,9 @@ metrics:
       v: 20661
     - t: '2026-12-18T11:53:29.185Z'
       v: 20661
-  lastAutoUpdated: '2026-12-18T11:53:29.185Z'
+    - t: '2026-12-18T17:16:44.217Z'
+      v: 20671
+  lastAutoUpdated: '2026-12-18T17:16:44.217Z'
   weeklyGrowthPct: -0.0
 fetch:
   github: fetchai/uAgents
@@ -50,7 +50,7 @@ readme:
     autonomous AI agents in Python. With simple and expressive decorators, you
     can have an agent that performs various tasks on a schedule or takes action
     on various events.
-  lastFetched: '2026-12-18T11:53:40.300Z'
+  lastFetched: '2026-12-18T17:16:54.871Z'
 repoInfo:
   language: Python
   license: Apache-2.0
