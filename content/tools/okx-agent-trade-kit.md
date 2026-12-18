@@ -10,11 +10,9 @@ tagline_en: OKX official MCP + CLI — 140 tools across spot / perp / options / 
 tagline_zh: 'OKX 官方 MCP + CLI,140 个工具覆盖现货 / 合约 / 期权 / bot / earn'
 metrics:
   npmMonthly: 7229
-  githubStars: 541
-  weeklyGrowthPct: 3
+  githubStars: 542
+  weeklyGrowthPct: 5
   _history:
-    - t: '2026-12-10T21:50:51.100Z'
-      v: 12237
     - t: '2026-12-11T13:17:49.026Z'
       v: 12072
     - t: '2026-12-12T09:04:17.210Z'
@@ -37,7 +35,9 @@ metrics:
       v: 12639
     - t: '2026-12-17T21:43:39.387Z'
       v: 12639
-  lastAutoUpdated: '2026-12-17T21:43:39.387Z'
+    - t: '2026-12-18T03:41:01.717Z'
+      v: 12649
+  lastAutoUpdated: '2026-12-18T03:41:01.717Z'
   lastPush: '2026-12-17T03:49:45Z'
   archived: false
 fetch:
@@ -155,7 +155,7 @@ readme:
 
     okx-trade-mcp setup --client vscode          # writes .mcp.json in current
     directory
-  lastFetched: '2026-12-17T21:43:50.820Z'
+  lastFetched: '2026-12-18T03:41:13.032Z'
 repoInfo:
   language: TypeScript
   license: MIT

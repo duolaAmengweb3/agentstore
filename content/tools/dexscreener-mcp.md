@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-01-06T14:59:12Z'
   archived: false
   _history:
-    - t: '2026-12-10T21:50:46.804Z'
-      v: 250
     - t: '2026-12-11T13:17:44.955Z'
       v: 250
     - t: '2026-12-12T09:04:13.133Z'
@@ -37,7 +35,9 @@ metrics:
       v: 250
     - t: '2026-12-17T21:43:35.195Z'
       v: 250
-  lastAutoUpdated: '2026-12-17T21:43:35.195Z'
+    - t: '2026-12-18T03:40:57.471Z'
+      v: 250
+  lastAutoUpdated: '2026-12-18T03:40:57.471Z'
   weeklyGrowthPct: 0
 fetch:
   github: openSVM/dexscreener-mcp-server
@@ -56,7 +56,7 @@ readme:
     npm install
     npm run build
     npm run setup
-  lastFetched: '2026-12-17T21:43:45.406Z'
+  lastFetched: '2026-12-18T03:41:07.697Z'
 repoInfo:
   language: JavaScript
   license: Unlicense
