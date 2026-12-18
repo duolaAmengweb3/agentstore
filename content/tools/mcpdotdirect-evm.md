@@ -12,11 +12,9 @@ metrics:
   npmMonthly: 8921
   githubStars: 380
   weeklyGrowthPct: 0
-  lastPush: '2026-12-18T03:40:59Z'
+  lastPush: '2026-12-18T08:35:49Z'
   archived: false
   _history:
-    - t: '2026-12-11T13:17:48.561Z'
-      v: 12711
     - t: '2026-12-12T09:04:16.717Z'
       v: 12711
     - t: '2026-12-13T03:45:58.367Z'
@@ -39,50 +37,21 @@ metrics:
       v: 12721
     - t: '2026-12-18T03:41:01.049Z'
       v: 12721
-  lastAutoUpdated: '2026-12-18T03:41:01.049Z'
+    - t: '2026-12-18T11:53:32.604Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-18T11:53:32.604Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
   about: >-
-    A comprehensive Model Context Protocol (MCP) server that provides blockchain
-    services across 60+ EVM-compatible networks. This server enables AI agents
-    to interact with Ethereum, Optimism, Arbitrum, Base, Polygon, and many other
-    EVM chains with a unified interface through 22 tools and 10 AI-guided
-    prompts.
-  modules:
-    - name: get_wallet_address
-      description: Get the address of the configured wallet (from EVM_PRIVATE_KEY) · none
-    - name: Tool Name
-      description: Description · Key Parameters
-    - name: '------------------------'
-      description: '----------------------------------- · --------------'
-    - name: get_chain_info
-      description: Get network information · network
-    - name: get_supported_networks
-      description: List all supported EVM networks · none
-    - name: get_gas_price
-      description: Get current gas prices on a network · network
-    - name: Tool Name
-      description: Description · Key Parameters
-    - name: '--------------------'
-      description: '---------------------------------- · --------------------'
-    - name: resolve_ens_name
-      description: 'Resolve ENS name to address · ensName, network'
-    - name: lookup_ens_address
-      description: 'Reverse lookup address to ENS name · address, network'
-    - name: Tool Name
-      description: Description · Key Parameters
-    - name: '-------------------------'
-      description: >-
-        --------------------------------- ·
-        ---------------------------------------
-    - name: get_block
-      description: 'Get block data · blockNumber or blockHash, network'
-    - name: get_latest_block
-      description: Get latest block data · network
-    - name: get_transaction
-      description: 'Get transaction details · txHash, network'
-  lastFetched: '2026-12-18T03:41:12.410Z'
+    Ask your AI assistant about EVM chains (Ethereum and the networks that run
+    the same Ethereum Virtual Machine, such as Base and Arbitrum), and have it
+    get a payment ready for you to approve. You approve it with whatever you
+    already use for that account: a browser or mobile wallet, a hardware wallet,
+    a Foundry signer, or a Safe's owners. The server needs no key of yours, so
+    every payment waits for your approval, and you should check what your wallet
+    shows before you approve.
+  lastFetched: '2026-12-18T11:53:44.628Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -93,8 +62,8 @@ repoInfo:
     - evm
     - mcp
     - mcp-server
-  contributors: 11
-  openIssues: 27
+  contributors: 12
+  openIssues: 8
   archived: false
   createdAt: '2025-03-08T23:00:04Z'
   defaultBranch: main

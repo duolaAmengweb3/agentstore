@@ -10,12 +10,10 @@ tagline_en: 'Crypto "deep research" agent tool — runs entirely local, 148 star
 tagline_zh: '加密"deep research"agent 工具,完全本地运行,148 star'
 metrics:
   githubStars: 174
-  weeklyGrowthPct: 1
+  weeklyGrowthPct: 0
   lastPush: '2026-12-03T14:34:26Z'
   archived: false
   _history:
-    - t: '2026-12-11T13:17:50.652Z'
-      v: 1730
     - t: '2026-12-12T09:04:18.758Z'
       v: 1740
     - t: '2026-12-13T03:46:00.566Z'
@@ -38,14 +36,16 @@ metrics:
       v: 1740
     - t: '2026-12-18T03:41:03.206Z'
       v: 1740
-  lastAutoUpdated: '2026-12-18T03:41:03.206Z'
+    - t: '2026-12-18T11:53:34.746Z'
+      v: 1740
+  lastAutoUpdated: '2026-12-18T11:53:34.746Z'
 fetch:
   github: aaronjmars/web3-research-mcp
 readme:
   about: >-
     Local MCP server for deep crypto token research across CoinGecko, DeFiLlama
     and web search. Free, no API key.
-  lastFetched: '2026-12-18T03:41:15.496Z'
+  lastFetched: '2026-12-18T11:53:47.856Z'
 repoInfo:
   language: TypeScript
   license: MIT

@@ -9,12 +9,10 @@ score: 7
 tagline_en: 'kukapay — 50+ TA-Lib indicators wrapped as MCP, 122 GitHub stars'
 tagline_zh: 'kukapay 50+ TA-Lib 指标 MCP 化,122 GitHub star'
 metrics:
-  githubStars: 131
+  githubStars: 132
   lastPush: '2025-12-06T01:07:31Z'
   archived: false
   _history:
-    - t: '2026-12-11T13:17:46.701Z'
-      v: 1310
     - t: '2026-12-12T09:04:14.881Z'
       v: 1310
     - t: '2026-12-13T03:45:56.631Z'
@@ -37,8 +35,10 @@ metrics:
       v: 1310
     - t: '2026-12-18T03:40:59.113Z'
       v: 1310
-  lastAutoUpdated: '2026-12-18T03:40:59.113Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-18T11:53:30.576Z'
+      v: 1320
+  lastAutoUpdated: '2026-12-18T11:53:30.576Z'
+  weeklyGrowthPct: 1
 fetch:
   github: kukapay/crypto-indicators-mcp
 readme:
@@ -59,7 +59,7 @@ readme:
     - >-
       Modular Design — Indicators and strategies are categorized for easy
       maintenance.
-  lastFetched: '2026-12-18T03:41:10.225Z'
+  lastFetched: '2026-12-18T11:53:42.356Z'
 repoInfo:
   language: JavaScript
   license: MIT
