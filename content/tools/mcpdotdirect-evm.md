@@ -12,11 +12,9 @@ metrics:
   npmMonthly: 8921
   githubStars: 380
   weeklyGrowthPct: 0
-  lastPush: '2026-12-18T20:46:16Z'
+  lastPush: '2026-12-19T00:39:18Z'
   archived: false
   _history:
-    - t: '2026-12-13T20:46:30.989Z'
-      v: 12721
     - t: '2026-12-14T12:01:35.023Z'
       v: 12721
     - t: '2026-12-15T13:37:55.936Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2026-12-18T21:30:33.699Z'
       v: 12721
-  lastAutoUpdated: '2026-12-18T21:30:33.699Z'
+    - t: '2026-12-19T03:37:12.854Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-19T03:37:12.854Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -48,10 +48,10 @@ readme:
     the same Ethereum Virtual Machine, such as Base and Arbitrum), and have it
     get a payment ready for you to approve. You approve it with whatever you
     already use for that account: a browser or mobile wallet, a hardware wallet,
-    a Foundry signer, or a Safe's owners. The server needs no key of yours, so
-    every payment waits for your approval, and you should check what your wallet
-    shows before you approve.
-  lastFetched: '2026-12-18T21:30:45.313Z'
+    a Foundry signer, or a Safe's owners. By default the server holds no key of
+    yours, so every payment waits for your approval, and you should check what
+    your wallet shows before you approve. A signing m
+  lastFetched: '2026-12-19T03:37:23.794Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -63,7 +63,7 @@ repoInfo:
     - mcp
     - mcp-server
   contributors: 12
-  openIssues: 10
+  openIssues: 4
   archived: false
   createdAt: '2025-03-08T23:00:04Z'
   defaultBranch: main
