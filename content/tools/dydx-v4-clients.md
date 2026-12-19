@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-12-02T17:24:25Z'
   archived: false
   _history:
-    - t: '2026-12-14T12:01:30.919Z'
-      v: 1200
     - t: '2026-12-15T13:37:52.141Z'
       v: 1200
     - t: '2026-12-16T08:18:36.824Z'
@@ -38,11 +36,13 @@ metrics:
       v: 1190
     - t: '2026-12-19T03:37:09.254Z'
       v: 1200
-  lastAutoUpdated: '2026-12-19T03:37:09.254Z'
+    - t: '2026-12-19T11:23:33.071Z'
+      v: 1200
+  lastAutoUpdated: '2026-12-19T11:23:33.071Z'
 fetch:
   github: dydxprotocol/v4-clients
 readme:
-  lastFetched: '2026-12-19T03:37:19.244Z'
+  lastFetched: '2026-12-19T11:23:42.046Z'
 repoInfo:
   language: JavaScript
   license: NOASSERTION

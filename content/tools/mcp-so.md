@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-10-25T03:19:27Z'
   archived: false
   _history:
-    - t: '2026-12-14T12:01:34.666Z'
-      v: 21250
     - t: '2026-12-15T13:37:55.591Z'
       v: 21250
     - t: '2026-12-16T08:18:39.774Z'
@@ -37,7 +35,9 @@ metrics:
       v: 21270
     - t: '2026-12-19T03:37:12.593Z'
       v: 21270
-  lastAutoUpdated: '2026-12-19T03:37:12.593Z'
+    - t: '2026-12-19T11:23:35.988Z'
+      v: 21270
+  lastAutoUpdated: '2026-12-19T11:23:35.988Z'
   weeklyGrowthPct: 0
 fetch:
   github: chatmcp/mcp-directory
@@ -54,7 +54,7 @@ readme:
   installCmd: |-
     git clone https://github.com/chatmcp/mcp-directory.git
     cd mcp-directory
-  lastFetched: '2026-12-19T03:37:23.446Z'
+  lastFetched: '2026-12-19T11:23:46.049Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
@@ -65,7 +65,7 @@ repoInfo:
     - mcp-servers
     - mcp-servers-directory
   contributors: 2
-  openIssues: 6878
+  openIssues: 6899
   archived: false
   createdAt: '2024-12-06T02:22:42Z'
   defaultBranch: main
