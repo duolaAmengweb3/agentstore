@@ -13,11 +13,9 @@ tagline_zh: '社区最全的币安 MCP:478+ 个 endpoint 覆盖现货 / margin /
 metrics:
   githubStars: 40
   weeklyGrowthPct: 0
-  lastPush: '2026-12-14T06:17:52Z'
+  lastPush: '2026-12-19T19:23:57Z'
   archived: false
   _history:
-    - t: '2026-12-16T08:18:34.608Z'
-      v: 400
     - t: '2026-12-16T20:41:49.644Z'
       v: 400
     - t: '2026-12-17T04:21:21.832Z'
@@ -40,7 +38,9 @@ metrics:
       v: 400
     - t: '2026-12-19T16:25:46.986Z'
       v: 400
-  lastAutoUpdated: '2026-12-19T16:25:46.986Z'
+    - t: '2026-12-19T20:48:39.361Z'
+      v: 400
+  lastAutoUpdated: '2026-12-19T20:48:39.361Z'
 fetch:
   github: nirholas/Binance-MCP
 readme:
@@ -52,7 +52,7 @@ readme:
   installCmd: >-
     BINANCE_API_KEY=... BINANCE_API_SECRET=... npx -y
     @nirholas/binance-mcp-server
-  lastFetched: '2026-12-19T16:25:57.032Z'
+  lastFetched: '2026-12-19T20:48:48.871Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
@@ -66,7 +66,7 @@ repoInfo:
     - crypto-exchange
     - crypto-trading
   contributors: 5
-  openIssues: 0
+  openIssues: 11
   archived: false
   createdAt: '2026-01-20T12:14:36Z'
   defaultBranch: main
