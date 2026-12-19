@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-12-14T06:17:52Z'
   archived: false
   _history:
-    - t: '2026-12-15T13:37:49.486Z'
-      v: 400
     - t: '2026-12-16T08:18:34.608Z'
       v: 400
     - t: '2026-12-16T20:41:49.644Z'
@@ -40,7 +38,9 @@ metrics:
       v: 400
     - t: '2026-12-19T11:23:30.672Z'
       v: 400
-  lastAutoUpdated: '2026-12-19T11:23:30.672Z'
+    - t: '2026-12-19T16:25:46.986Z'
+      v: 400
+  lastAutoUpdated: '2026-12-19T16:25:46.986Z'
 fetch:
   github: nirholas/Binance-MCP
 readme:
@@ -52,7 +52,7 @@ readme:
   installCmd: >-
     BINANCE_API_KEY=... BINANCE_API_SECRET=... npx -y
     @nirholas/binance-mcp-server
-  lastFetched: '2026-12-19T11:23:39.211Z'
+  lastFetched: '2026-12-19T16:25:57.032Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
