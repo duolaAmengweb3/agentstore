@@ -15,8 +15,6 @@ metrics:
   githubStars: 1788
   weeklyGrowthPct: 0
   _history:
-    - t: '2026-12-17T12:14:55.065Z'
-      v: 23828
     - t: '2026-12-17T21:43:40.102Z'
       v: 23828
     - t: '2026-12-18T03:41:02.447Z'
@@ -39,7 +37,9 @@ metrics:
       v: 23972
     - t: '2026-12-20T11:30:07.415Z'
       v: 23929
-  lastAutoUpdated: '2026-12-20T11:30:07.415Z'
+    - t: '2026-12-20T16:42:23.724Z'
+      v: 23929
+  lastAutoUpdated: '2026-12-20T16:42:23.724Z'
   lastPush: '2026-05-14T18:46:54Z'
   archived: false
 fetch:
@@ -56,7 +56,7 @@ readme:
     - const keyPair = Keypair.fromSecretKey(bs58.decode("YOUR_SECRET_KEY"))
     - const wallet = new KeypairWallet(keyPair)
     - const agent = new SolanaAgentKit(
-  lastFetched: '2026-12-20T11:30:17.942Z'
+  lastFetched: '2026-12-20T16:42:36.337Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
@@ -68,7 +68,7 @@ repoInfo:
     - solana-langchain
     - web3js
   contributors: 86
-  openIssues: 101
+  openIssues: 102
   archived: false
   createdAt: '2024-11-17T09:10:19Z'
   defaultBranch: v2

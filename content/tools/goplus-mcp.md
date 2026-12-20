@@ -17,8 +17,6 @@ metrics:
   lastPush: '2025-05-29T04:31:38Z'
   archived: false
   _history:
-    - t: '2026-12-17T12:14:50.700Z'
-      v: 3491
     - t: '2026-12-17T21:43:36.134Z'
       v: 3491
     - t: '2026-12-18T03:40:58.222Z'
@@ -41,7 +39,9 @@ metrics:
       v: 3491
     - t: '2026-12-20T11:30:03.384Z'
       v: 3491
-  lastAutoUpdated: '2026-12-20T11:30:03.384Z'
+    - t: '2026-12-20T16:42:19.596Z'
+      v: 3491
+  lastAutoUpdated: '2026-12-20T16:42:19.596Z'
 fetch:
   github: GoPlusSecurity/goplus-mcp
 readme:
@@ -52,7 +52,7 @@ readme:
     Through this server, LLM Client can directly access and analyze blockchain
     security data, helping users with token security analysis, address risk
     assessment, and comprehensive Web3 security checks.
-  lastFetched: '2026-12-20T11:30:13.118Z'
+  lastFetched: '2026-12-20T16:42:30.539Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
