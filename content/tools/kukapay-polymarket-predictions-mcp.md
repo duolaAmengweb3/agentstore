@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-09-23T08:30:54Z'
   archived: false
   _history:
-    - t: '2026-12-17T04:21:26.846Z'
-      v: 50
     - t: '2026-12-17T12:14:52.451Z'
       v: 50
     - t: '2026-12-17T21:43:37.663Z'
@@ -37,7 +35,9 @@ metrics:
       v: 50
     - t: '2026-12-20T03:19:19.891Z'
       v: 50
-  lastAutoUpdated: '2026-12-20T03:19:19.891Z'
+    - t: '2026-12-20T11:30:05.152Z'
+      v: 50
+  lastAutoUpdated: '2026-12-20T11:30:05.152Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/polymarket-predictions-mcp
@@ -63,7 +63,7 @@ readme:
     - >-
       Formatted Outputs — Uses tabulate for clean, readable table outputs and
       handles JSON parsing for outcomes and prices.
-  lastFetched: '2026-12-20T03:19:30.166Z'
+  lastFetched: '2026-12-20T11:30:15.210Z'
 repoInfo:
   language: Python
   license: MIT

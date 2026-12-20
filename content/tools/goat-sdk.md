@@ -11,12 +11,10 @@ tagline_zh: '200+ 集成的多链 agent 工具包,内置 MCP adapter'
 metrics:
   npmMonthly: 6421
   githubStars: 1016
-  weeklyGrowthPct: -0.0
+  weeklyGrowthPct: 0
   lastPush: '2026-07-02T19:10:23Z'
   archived: false
   _history:
-    - t: '2026-12-17T04:21:25.091Z'
-      v: 16591
     - t: '2026-12-17T12:14:50.722Z'
       v: 16581
     - t: '2026-12-17T21:43:36.163Z'
@@ -39,7 +37,9 @@ metrics:
       v: 16581
     - t: '2026-12-20T03:19:18.272Z'
       v: 16581
-  lastAutoUpdated: '2026-12-20T03:19:18.272Z'
+    - t: '2026-12-20T11:30:03.367Z'
+      v: 16581
+  lastAutoUpdated: '2026-12-20T11:30:03.367Z'
 fetch:
   github: goat-sdk/goat
 readme:
@@ -94,7 +94,7 @@ readme:
       description: >-
         Bridge tokens on DeBridge · @goat-sdk/plugin-debridge ·
         goat-sdk-plugin-debridge
-  lastFetched: '2026-12-20T03:19:27.667Z'
+  lastFetched: '2026-12-20T11:30:12.796Z'
 repoInfo:
   language: TypeScript
   license: MIT
