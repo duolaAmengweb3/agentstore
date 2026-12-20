@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-03-17T22:20:54Z'
   archived: false
   _history:
-    - t: '2026-12-17T21:43:35.236Z'
-      v: 90
     - t: '2026-12-18T03:40:57.415Z'
       v: 90
     - t: '2026-12-18T11:53:28.688Z'
@@ -37,7 +35,9 @@ metrics:
       v: 90
     - t: '2026-12-20T16:42:18.559Z'
       v: 90
-  lastAutoUpdated: '2026-12-20T16:42:18.559Z'
+    - t: '2026-12-20T21:00:07.601Z'
+      v: 90
+  lastAutoUpdated: '2026-12-20T21:00:07.601Z'
   weeklyGrowthPct: 0
 fetch:
   github: dcSpark/mcp-server-defillama
@@ -47,7 +47,7 @@ readme:
     Claude with access to DeFi data via the DefiLlama API. The server enables
     Claude to perform operations like retrieving protocol TVL data, chain TVL
     data, token prices, and stablecoin information.
-  lastFetched: '2026-12-20T16:42:28.984Z'
+  lastFetched: '2026-12-20T21:00:17.457Z'
 repoInfo:
   language: TypeScript
   license: MIT

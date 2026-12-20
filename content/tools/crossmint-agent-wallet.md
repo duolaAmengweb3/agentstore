@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-02-09T21:35:15Z'
   archived: false
   _history:
-    - t: '2026-12-17T21:43:34.792Z'
-      v: 10
     - t: '2026-12-18T03:40:57.020Z'
       v: 10
     - t: '2026-12-18T11:53:28.313Z'
@@ -39,7 +37,9 @@ metrics:
       v: 10
     - t: '2026-12-20T16:42:18.211Z'
       v: 10
-  lastAutoUpdated: '2026-12-20T16:42:18.211Z'
+    - t: '2026-12-20T21:00:07.302Z'
+      v: 10
+  lastAutoUpdated: '2026-12-20T21:00:07.302Z'
   weeklyGrowthPct: 0
 fetch:
   github: Crossmint/mcp-crossmint-checkout
@@ -58,7 +58,7 @@ readme:
   installCmd: |-
     git clone https://github.com/Crossmint/mcp-crossmint-checkout.git
        cd mcp-crossmint-checkout
-  lastFetched: '2026-12-20T16:42:28.650Z'
+  lastFetched: '2026-12-20T21:00:17.157Z'
 repoInfo:
   language: JavaScript
   license: null
