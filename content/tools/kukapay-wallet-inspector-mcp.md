@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-06-01T09:39:07Z'
   archived: false
   _history:
-    - t: '2026-12-18T17:16:46.604Z'
-      v: 90
     - t: '2026-12-18T21:30:33.175Z'
       v: 90
     - t: '2026-12-19T03:37:12.487Z'
@@ -37,7 +35,9 @@ metrics:
       v: 90
     - t: '2026-12-21T14:00:38.077Z'
       v: 90
-  lastAutoUpdated: '2026-12-21T14:00:38.077Z'
+    - t: '2026-12-21T23:58:32.384Z'
+      v: 90
+  lastAutoUpdated: '2026-12-21T23:58:32.384Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/wallet-inspector-mcp
@@ -52,7 +52,7 @@ readme:
     - >-
       Flexible Output — Balances in ASCII tables, activities and transactions in
       structured text.
-  lastFetched: '2026-12-21T14:00:50.251Z'
+  lastFetched: '2026-12-21T23:58:46.988Z'
 repoInfo:
   language: Python
   license: MIT

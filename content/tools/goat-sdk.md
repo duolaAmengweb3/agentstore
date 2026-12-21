@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-07-02T19:10:23Z'
   archived: false
   _history:
-    - t: '2026-12-18T17:16:44.503Z'
-      v: 16581
     - t: '2026-12-18T21:30:30.752Z'
       v: 16581
     - t: '2026-12-19T03:37:10.197Z'
@@ -39,7 +37,9 @@ metrics:
       v: 16581
     - t: '2026-12-21T14:00:35.553Z'
       v: 16581
-  lastAutoUpdated: '2026-12-21T14:00:35.553Z'
+    - t: '2026-12-21T23:58:29.372Z'
+      v: 16581
+  lastAutoUpdated: '2026-12-21T23:58:29.372Z'
 fetch:
   github: goat-sdk/goat
 readme:
@@ -94,7 +94,7 @@ readme:
       description: >-
         Bridge tokens on DeBridge · @goat-sdk/plugin-debridge ·
         goat-sdk-plugin-debridge
-  lastFetched: '2026-12-21T14:00:46.902Z'
+  lastFetched: '2026-12-21T23:58:41.932Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -104,7 +104,7 @@ repoInfo:
     - blockchain
     - crypto
   contributors: 70
-  openIssues: 100
+  openIssues: 105
   archived: false
   createdAt: '2024-11-26T18:46:09Z'
   defaultBranch: main
