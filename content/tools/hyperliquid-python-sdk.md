@@ -12,13 +12,11 @@ tagline_en: >-
 tagline_zh: 'HL 官方 Python SDK,原生支持 agent wallet 签名(可下单不可提币)'
 metrics:
   npmMonthly: 18883
-  githubStars: 1945
+  githubStars: 1947
   weeklyGrowthPct: 0
   lastPush: '2026-12-04T04:11:39Z'
   archived: false
   _history:
-    - t: '2026-12-18T11:53:30.035Z'
-      v: 38303
     - t: '2026-12-18T17:16:45.078Z'
       v: 38313
     - t: '2026-12-18T21:30:31.288Z'
@@ -41,13 +39,15 @@ metrics:
       v: 38333
     - t: '2026-12-21T03:41:17.642Z'
       v: 38333
-  lastAutoUpdated: '2026-12-21T03:41:17.642Z'
+    - t: '2026-12-21T14:00:36.107Z'
+      v: 38353
+  lastAutoUpdated: '2026-12-21T14:00:36.107Z'
 fetch:
   github: hyperliquid-dex/hyperliquid-python-sdk
 readme:
   about: SDK for Hyperliquid API trading with Python.
   installCmd: pip install hyperliquid-python-sdk
-  lastFetched: '2026-12-21T03:41:28.777Z'
+  lastFetched: '2026-12-21T14:00:47.769Z'
 repoInfo:
   language: Python
   license: MIT

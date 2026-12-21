@@ -10,13 +10,11 @@ tagline_en: Solana Agent Kit exposed as an MCP server
 tagline_zh: Solana Agent Kit 的 MCP 服务器版本
 metrics:
   npmMonthly: 12483
-  githubStars: 167
+  githubStars: 168
   weeklyGrowthPct: 0
   lastPush: '2025-05-20T18:49:30Z'
   archived: false
   _history:
-    - t: '2026-12-18T11:53:34.137Z'
-      v: 14153
     - t: '2026-12-18T17:16:49.118Z'
       v: 14153
     - t: '2026-12-18T21:30:35.278Z'
@@ -39,7 +37,9 @@ metrics:
       v: 14153
     - t: '2026-12-21T03:41:21.922Z'
       v: 14153
-  lastAutoUpdated: '2026-12-21T03:41:21.922Z'
+    - t: '2026-12-21T14:00:40.493Z'
+      v: 14163
+  lastAutoUpdated: '2026-12-21T14:00:40.493Z'
 fetch:
   github: sendaifun/solana-mcp
 readme:
@@ -52,7 +52,7 @@ readme:
     - Execute transactions
     - Query account information
     - Manage Solana wallets
-  lastFetched: '2026-12-21T03:41:34.310Z'
+  lastFetched: '2026-12-21T14:00:53.334Z'
 repoInfo:
   language: Shell
   license: Apache-2.0
