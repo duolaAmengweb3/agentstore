@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-11-18T12:21:25Z'
   archived: false
   _history:
-    - t: '2026-12-18T03:40:55.232Z'
-      v: 760
     - t: '2026-12-18T11:53:26.246Z'
       v: 760
     - t: '2026-12-18T17:16:41.095Z'
@@ -37,14 +35,16 @@ metrics:
       v: 760
     - t: '2026-12-20T21:00:05.346Z'
       v: 760
-  lastAutoUpdated: '2026-12-20T21:00:05.346Z'
+    - t: '2026-12-21T03:41:13.778Z'
+      v: 760
+  lastAutoUpdated: '2026-12-21T03:41:13.778Z'
   weeklyGrowthPct: 0
 fetch:
   github: binance/binance-cli
 readme:
   about: A simple CLI that interacts with the Binance API
   installCmd: npm uninstall -g @binance/binance-cli
-  lastFetched: '2026-12-20T21:00:14.472Z'
+  lastFetched: '2026-12-21T03:41:23.621Z'
 repoInfo:
   language: Rust
   license: null
