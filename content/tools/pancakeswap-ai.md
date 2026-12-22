@@ -10,11 +10,9 @@ tagline_en: 'PancakeSwap official AI — planner-only mode, never executes on yo
 tagline_zh: 'PancakeSwap 官方 AI(BNB 链):Planner-only 模式,只给计划不下单'
 metrics:
   githubStars: 53
-  lastPush: '2026-12-15T02:21:11Z'
+  lastPush: '2026-12-22T21:51:22Z'
   archived: false
   _history:
-    - t: '2026-12-19T11:23:36.952Z'
-      v: 530
     - t: '2026-12-19T16:25:54.305Z'
       v: 530
     - t: '2026-12-19T20:48:46.299Z'
@@ -37,7 +35,9 @@ metrics:
       v: 530
     - t: '2026-12-22T13:36:37.913Z'
       v: 530
-  lastAutoUpdated: '2026-12-22T13:36:37.913Z'
+    - t: '2026-12-22T22:41:51.140Z'
+      v: 530
+  lastAutoUpdated: '2026-12-22T22:41:51.140Z'
   weeklyGrowthPct: 0
 fetch:
   github: pancakeswap/pancakeswap-ai
@@ -57,13 +57,13 @@ readme:
     links
 
     /plugin install pancakeswap-farming   # Farming planner
-  lastFetched: '2026-12-22T13:36:52.057Z'
+  lastFetched: '2026-12-22T22:42:01.559Z'
 repoInfo:
   language: JavaScript
   license: null
   topics: []
   contributors: 7
-  openIssues: 38
+  openIssues: 39
   archived: false
   createdAt: '2026-02-27T15:28:59Z'
   defaultBranch: main

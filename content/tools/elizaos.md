@@ -15,8 +15,6 @@ metrics:
   githubStars: 20004
   weeklyGrowthPct: -0.0
   _history:
-    - t: '2026-12-19T11:23:33.269Z'
-      v: 277250
     - t: '2026-12-19T16:25:49.613Z'
       v: 277250
     - t: '2026-12-19T20:48:42.017Z'
@@ -39,8 +37,10 @@ metrics:
       v: 276281
     - t: '2026-12-22T13:36:32.622Z'
       v: 276220
-  lastAutoUpdated: '2026-12-22T13:36:32.622Z'
-  lastPush: '2026-12-22T06:50:22Z'
+    - t: '2026-12-22T22:41:47.092Z'
+      v: 276220
+  lastAutoUpdated: '2026-12-22T22:41:47.092Z'
+  lastPush: '2026-12-22T22:02:42Z'
   archived: false
 fetch:
   github: elizaOS/eliza
@@ -52,7 +52,7 @@ readme:
     on the device; the cloud serves identity, billing and model access. The
     specification covers requirements, Quint models, and the generated contracts
     for the VibeLang and Effect implementation.
-  lastFetched: '2026-12-22T13:36:45.220Z'
+  lastFetched: '2026-12-22T22:41:56.688Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -66,7 +66,7 @@ repoInfo:
     - discord
     - eliza
   contributors: 35
-  openIssues: 9674
+  openIssues: 10261
   archived: false
   createdAt: '2024-07-09T07:55:40Z'
   defaultBranch: develop

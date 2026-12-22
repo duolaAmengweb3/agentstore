@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-12-06T13:45:37Z'
   archived: false
   _history:
-    - t: '2026-12-19T11:23:37.881Z'
-      v: 54170
     - t: '2026-12-19T16:25:55.304Z'
       v: 54170
     - t: '2026-12-19T20:48:47.543Z'
@@ -39,7 +37,9 @@ metrics:
       v: 54230
     - t: '2026-12-22T13:36:39.123Z'
       v: 54240
-  lastAutoUpdated: '2026-12-22T13:36:39.123Z'
+    - t: '2026-12-22T22:41:51.989Z'
+      v: 54240
+  lastAutoUpdated: '2026-12-22T22:41:51.989Z'
 fetch:
   github: atilaahmettaner/tradingview-mcp
 readme:
@@ -47,7 +47,7 @@ readme:
     15 seconds, real output (market data as of 13 Oct 2026) · this server,
     hosted as TradingMCP · watch in full quality
   installCmd: 'pip install "git+https://github.com/atilaahmettaner/tradingmcp"'
-  lastFetched: '2026-12-22T13:36:53.648Z'
+  lastFetched: '2026-12-22T22:42:02.953Z'
 repoInfo:
   language: Python
   license: MIT
