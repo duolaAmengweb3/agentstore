@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-12-19T00:39:18Z'
   archived: false
   _history:
-    - t: '2026-12-18T21:30:33.699Z'
-      v: 12721
     - t: '2026-12-19T03:37:12.854Z'
       v: 12721
     - t: '2026-12-19T11:23:36.299Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2026-12-21T23:58:33.011Z'
       v: 12721
-  lastAutoUpdated: '2026-12-21T23:58:33.011Z'
+    - t: '2026-12-22T05:57:43.018Z'
+      v: 12721
+  lastAutoUpdated: '2026-12-22T05:57:43.018Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -51,7 +51,7 @@ readme:
     a Foundry signer, or a Safe's owners. By default the server holds no key of
     yours, so every payment waits for your approval, and you should check what
     your wallet shows before you approve. A signing m
-  lastFetched: '2026-12-21T23:58:47.896Z'
+  lastFetched: '2026-12-22T05:57:53.071Z'
 repoInfo:
   language: TypeScript
   license: MIT
