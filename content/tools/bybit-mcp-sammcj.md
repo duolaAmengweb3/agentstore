@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-05-26T07:20:06Z'
   archived: true
   _history:
-    - t: '2026-12-19T20:48:40.370Z'
-      v: 160
     - t: '2026-12-20T03:19:16.412Z'
       v: 160
     - t: '2026-12-20T11:30:00.948Z'
@@ -38,7 +36,9 @@ metrics:
       v: 160
     - t: '2026-12-23T04:31:09.793Z'
       v: 160
-  lastAutoUpdated: '2026-12-23T04:31:09.793Z'
+    - t: '2026-12-23T12:59:20.890Z'
+      v: 160
+  lastAutoUpdated: '2026-12-23T12:59:20.890Z'
   weeklyGrowthPct: 0
 fetch:
   github: sammcj/bybit-mcp
@@ -66,7 +66,7 @@ readme:
     - cp .env.example .env
     - code .env
   installCmd: pnpm i
-  lastFetched: '2026-12-23T04:31:19.399Z'
+  lastFetched: '2026-12-23T12:59:30.112Z'
 repoInfo:
   language: TypeScript
   license: MIT

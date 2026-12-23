@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-03-06T16:29:54Z'
   archived: false
   _history:
-    - t: '2026-12-19T20:48:45.336Z'
-      v: 440
     - t: '2026-12-20T03:19:20.790Z'
       v: 440
     - t: '2026-12-20T11:30:06.002Z'
@@ -38,13 +36,15 @@ metrics:
       v: 440
     - t: '2026-12-23T04:31:14.850Z'
       v: 440
-  lastAutoUpdated: '2026-12-23T04:31:14.850Z'
+    - t: '2026-12-23T12:59:25.660Z'
+      v: 440
+  lastAutoUpdated: '2026-12-23T12:59:25.660Z'
   weeklyGrowthPct: 0
 fetch:
   github: mektigboy/server-hyperliquid
 readme:
   about: An MCP server implementation that integrates the Hyperliquid SDK.
-  lastFetched: '2026-12-23T04:31:26.526Z'
+  lastFetched: '2026-12-23T12:59:38.365Z'
 repoInfo:
   language: TypeScript
   license: MIT
