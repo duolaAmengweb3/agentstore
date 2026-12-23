@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-05-07T10:18:58Z'
   archived: false
   _history:
-    - t: '2026-12-19T16:25:51.805Z'
-      v: 160
     - t: '2026-12-19T20:48:43.905Z'
       v: 160
     - t: '2026-12-20T03:19:19.481Z'
@@ -38,7 +36,9 @@ metrics:
       v: 160
     - t: '2026-12-22T22:41:48.905Z'
       v: 160
-  lastAutoUpdated: '2026-12-22T22:41:48.905Z'
+    - t: '2026-12-23T04:31:13.379Z'
+      v: 160
+  lastAutoUpdated: '2026-12-23T04:31:13.379Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/crypto-orderbook-mcp
@@ -55,7 +55,7 @@ readme:
       Cross-Exchange Comparison — Compare order book depth and imbalance across
       multiple exchanges in a unified Markdown table.
     - 'Supported Exchanges — Binance, Kraken, Coinbase, Bitfinex, Okx, Bybit'
-  lastFetched: '2026-12-22T22:41:58.969Z'
+  lastFetched: '2026-12-23T04:31:24.598Z'
 repoInfo:
   language: Python
   license: MIT
