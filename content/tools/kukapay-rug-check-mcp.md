@@ -9,12 +9,10 @@ score: 7.2
 tagline_en: Solana rug detection via RugCheck.xyz — 19 stars
 tagline_zh: 'Solana rug 检测(通过 RugCheck.xyz),19 star'
 metrics:
-  githubStars: 28
+  githubStars: 29
   lastPush: '2025-05-06T08:52:14Z'
   archived: false
   _history:
-    - t: '2026-12-20T03:19:19.743Z'
-      v: 260
     - t: '2026-12-20T11:30:05.040Z'
       v: 260
     - t: '2026-12-20T16:42:21.437Z'
@@ -37,8 +35,10 @@ metrics:
       v: 270
     - t: '2026-12-23T12:59:24.539Z'
       v: 280
-  lastAutoUpdated: '2026-12-23T12:59:24.539Z'
-  weeklyGrowthPct: 8
+    - t: '2026-12-23T22:29:57.765Z'
+      v: 290
+  lastAutoUpdated: '2026-12-23T22:29:57.765Z'
+  weeklyGrowthPct: 12
 fetch:
   github: kukapay/rug-check-mcp
 readme:
@@ -52,7 +52,7 @@ readme:
     - >-
       Structured Output — Returns detailed token information including name,
       symbol, Snif score, market cap, price, supply, risks, and audit status.
-  lastFetched: '2026-12-23T12:59:37.615Z'
+  lastFetched: '2026-12-23T22:30:10.761Z'
 repoInfo:
   language: Python
   license: MIT

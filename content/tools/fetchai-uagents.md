@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-12-17T14:53:02Z'
   archived: false
   _history:
-    - t: '2026-12-20T03:19:17.912Z'
-      v: 20671
     - t: '2026-12-20T11:30:02.988Z'
       v: 20671
     - t: '2026-12-20T16:42:19.250Z'
@@ -40,7 +38,9 @@ metrics:
       v: 20681
     - t: '2026-12-23T12:59:22.540Z'
       v: 20681
-  lastAutoUpdated: '2026-12-23T12:59:22.540Z'
+    - t: '2026-12-23T22:29:55.548Z'
+      v: 20681
+  lastAutoUpdated: '2026-12-23T22:29:55.548Z'
   weeklyGrowthPct: 0
 fetch:
   github: fetchai/uAgents
@@ -50,7 +50,7 @@ readme:
     autonomous AI agents in Python. With simple and expressive decorators, you
     can have an agent that performs various tasks on a schedule or takes action
     on various events.
-  lastFetched: '2026-12-23T12:59:34.077Z'
+  lastFetched: '2026-12-23T22:30:06.646Z'
 repoInfo:
   language: Python
   license: Apache-2.0
