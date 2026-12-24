@@ -9,12 +9,10 @@ score: 7.6
 tagline_en: Solana memecoin trend + KOL trade detection
 tagline_zh: Solana memecoin 趋势 + KOL 交易检测
 metrics:
-  githubStars: 7
+  githubStars: 8
   lastPush: '2025-06-15T02:39:39Z'
   archived: false
   _history:
-    - t: '2026-12-20T11:30:05.083Z'
-      v: 70
     - t: '2026-12-20T16:42:21.453Z'
       v: 70
     - t: '2026-12-20T21:00:10.382Z'
@@ -37,8 +35,10 @@ metrics:
       v: 70
     - t: '2026-12-23T22:29:57.782Z'
       v: 70
-  lastAutoUpdated: '2026-12-23T22:29:57.782Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-24T04:38:09.965Z'
+      v: 80
+  lastAutoUpdated: '2026-12-24T04:38:09.965Z'
+  weeklyGrowthPct: 14
 fetch:
   github: kukapay/memecoin-radar-mcp
 readme:
@@ -65,7 +65,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/memecoin-radar-mcp.git
        cd memecoin-radar-mcp
-  lastFetched: '2026-12-23T22:30:10.344Z'
+  lastFetched: '2026-12-24T04:38:21.861Z'
 repoInfo:
   language: Python
   license: MIT

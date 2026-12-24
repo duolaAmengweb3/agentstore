@@ -13,8 +13,6 @@ metrics:
   githubStars: 545
   weeklyGrowthPct: 7
   _history:
-    - t: '2026-12-20T11:30:06.579Z'
-      v: 13223
     - t: '2026-12-20T16:42:23.031Z'
       v: 13233
     - t: '2026-12-20T21:00:12.119Z'
@@ -37,7 +35,9 @@ metrics:
       v: 14164
     - t: '2026-12-23T22:29:59.570Z'
       v: 14164
-  lastAutoUpdated: '2026-12-23T22:29:59.570Z'
+    - t: '2026-12-24T04:38:11.741Z'
+      v: 14164
+  lastAutoUpdated: '2026-12-24T04:38:11.741Z'
   lastPush: '2026-12-17T03:49:45Z'
   archived: false
 fetch:
@@ -155,7 +155,7 @@ readme:
 
     okx-trade-mcp setup --client vscode          # writes .mcp.json in current
     directory
-  lastFetched: '2026-12-23T22:30:12.442Z'
+  lastFetched: '2026-12-24T04:38:23.656Z'
 repoInfo:
   language: TypeScript
   license: MIT
