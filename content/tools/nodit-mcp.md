@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-12-21T06:12:54Z'
   archived: false
   _history:
-    - t: '2026-12-20T21:00:11.698Z'
-      v: 230
     - t: '2026-12-21T03:41:20.537Z'
       v: 230
     - t: '2026-12-21T14:00:38.938Z'
@@ -37,7 +35,9 @@ metrics:
       v: 230
     - t: '2026-12-24T13:06:16.702Z'
       v: 230
-  lastAutoUpdated: '2026-12-24T13:06:16.702Z'
+    - t: '2026-12-24T22:25:54.257Z'
+      v: 230
+  lastAutoUpdated: '2026-12-24T22:25:54.257Z'
   weeklyGrowthPct: 0
 fetch:
   github: noditlabs/nodit-mcp-server
@@ -59,7 +59,7 @@ readme:
     - >-
       Easily develop with blockchain MCP in both local and remote integration,
       depending on your workflow needs.
-  lastFetched: '2026-12-24T13:06:29.163Z'
+  lastFetched: '2026-12-24T22:26:06.235Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
