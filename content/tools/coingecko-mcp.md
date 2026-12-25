@@ -11,12 +11,10 @@ tagline_en: >-
   for agents
 tagline_zh: 'CoinGecko 官方 MCP:15k 币 + 200+ 网络,agent 查价第一站'
 metrics:
-  npmMonthly: 4017
+  npmMonthly: 4074
   githubStars: 221
-  weeklyGrowthPct: 7
+  weeklyGrowthPct: 8
   _history:
-    - t: '2026-12-21T14:00:33.878Z'
-      v: 5834
     - t: '2026-12-21T23:58:27.987Z'
       v: 5834
     - t: '2026-12-22T05:57:39.203Z'
@@ -39,7 +37,9 @@ metrics:
       v: 6227
     - t: '2026-12-25T04:17:54.151Z'
       v: 6227
-  lastAutoUpdated: '2026-12-25T04:17:54.151Z'
+    - t: '2026-12-25T12:57:09.181Z'
+      v: 6284
+  lastAutoUpdated: '2026-12-25T12:57:09.181Z'
 fetch:
   npm: '@coingecko/coingecko-mcp'
 summary_en: >-
