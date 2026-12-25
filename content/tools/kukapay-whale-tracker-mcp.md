@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-05-07T17:24:04Z'
   archived: false
   _history:
-    - t: '2026-12-21T23:58:32.408Z'
-      v: 590
     - t: '2026-12-22T05:57:42.625Z'
       v: 590
     - t: '2026-12-22T13:36:36.287Z'
@@ -38,7 +36,9 @@ metrics:
       v: 590
     - t: '2026-12-25T12:57:12.525Z'
       v: 590
-  lastAutoUpdated: '2026-12-25T12:57:12.525Z'
+    - t: '2026-12-25T22:23:41.508Z'
+      v: 590
+  lastAutoUpdated: '2026-12-25T22:23:41.508Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/whale-tracker-mcp
@@ -67,7 +67,7 @@ readme:
       to the Whale Alert API.
   examples:
     - mcp dev whale_tracker.py --with-editable .
-  lastFetched: '2026-12-25T12:57:23.182Z'
+  lastFetched: '2026-12-25T22:23:55.563Z'
 repoInfo:
   language: Python
   license: MIT

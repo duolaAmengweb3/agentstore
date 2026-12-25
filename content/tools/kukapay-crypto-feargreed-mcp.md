@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-05-10T14:16:11Z'
   archived: false
   _history:
-    - t: '2026-12-21T23:58:30.385Z'
-      v: 530
     - t: '2026-12-22T05:57:41.463Z'
       v: 530
     - t: '2026-12-22T13:36:34.758Z'
@@ -37,7 +35,9 @@ metrics:
       v: 530
     - t: '2026-12-25T12:57:11.464Z'
       v: 530
-  lastAutoUpdated: '2026-12-25T12:57:11.464Z'
+    - t: '2026-12-25T22:23:40.189Z'
+      v: 530
+  lastAutoUpdated: '2026-12-25T22:23:40.189Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/crypto-feargreed-mcp
@@ -61,7 +61,7 @@ readme:
     - >-
       Prompt Generation — Provides a prompt template for interpreting index
       values.
-  lastFetched: '2026-12-25T12:57:21.648Z'
+  lastFetched: '2026-12-25T22:23:53.750Z'
 repoInfo:
   language: Python
   license: MIT

@@ -16,8 +16,6 @@ metrics:
   lastPush: '2025-05-01T15:55:14Z'
   archived: false
   _history:
-    - t: '2026-12-21T23:58:35.526Z'
-      v: 643
     - t: '2026-12-22T05:57:44.962Z'
       v: 643
     - t: '2026-12-22T13:36:39.485Z'
@@ -40,14 +38,16 @@ metrics:
       v: 643
     - t: '2026-12-25T12:57:15.455Z'
       v: 643
-  lastAutoUpdated: '2026-12-25T12:57:15.455Z'
+    - t: '2026-12-25T22:23:45.294Z'
+      v: 643
+  lastAutoUpdated: '2026-12-25T22:23:45.294Z'
   weeklyGrowthPct: 0
 fetch:
   github: vertex-protocol/vertex-python-sdk
 readme:
   about: This is the Python SDK for the Vertex Protocol API.
   installCmd: pip install vertex-protocol
-  lastFetched: '2026-12-25T12:57:25.981Z'
+  lastFetched: '2026-12-25T22:23:59.277Z'
 repoInfo:
   language: Python
   license: null
