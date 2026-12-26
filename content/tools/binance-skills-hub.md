@@ -9,13 +9,11 @@ score: 8.7
 tagline_en: 'Binance official Skills Hub — 20+ agent skills, npx-installable'
 tagline_zh: '币安官方 20+ Skills(Markdown + YAML 格式,可 npx skills add 安装)'
 metrics:
-  githubStars: 1257
+  githubStars: 1258
   weeklyGrowthPct: 0
   lastPush: '2026-12-04T09:53:09Z'
   archived: false
   _history:
-    - t: '2026-12-22T13:36:29.659Z'
-      v: 12550
     - t: '2026-12-22T22:41:44.539Z'
       v: 12560
     - t: '2026-12-23T04:31:08.582Z'
@@ -38,7 +36,9 @@ metrics:
       v: 12570
     - t: '2026-12-26T04:15:59.925Z'
       v: 12570
-  lastAutoUpdated: '2026-12-26T04:15:59.925Z'
+    - t: '2026-12-26T12:18:04.243Z'
+      v: 12580
+  lastAutoUpdated: '2026-12-26T12:18:04.243Z'
 fetch:
   github: binance/binance-skills-hub
 readme:
@@ -47,7 +47,7 @@ readme:
     access to crypto: both centralized and decentralized. Search tokens, execute
     trades, track wallets, monitor signals, and interact with DeFi protocols,
     all through natural language.
-  lastFetched: '2026-12-26T04:16:09.329Z'
+  lastFetched: '2026-12-26T12:18:13.869Z'
 repoInfo:
   language: Python
   license: null

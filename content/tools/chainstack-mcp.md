@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-12-07T16:20:10Z'
   archived: false
   _history:
-    - t: '2026-12-22T13:36:31.503Z'
-      v: 3162
     - t: '2026-12-22T22:41:45.746Z'
       v: 3162
     - t: '2026-12-23T04:31:10.140Z'
@@ -38,7 +36,9 @@ metrics:
       v: 3162
     - t: '2026-12-26T04:16:01.112Z'
       v: 3162
-  lastAutoUpdated: '2026-12-26T04:16:01.112Z'
+    - t: '2026-12-26T12:18:05.613Z'
+      v: 3162
+  lastAutoUpdated: '2026-12-26T12:18:05.613Z'
   weeklyGrowthPct: 0
 fetch:
   github: chainstacklabs/mcp-server
@@ -50,7 +50,7 @@ readme:
   examples:
     - get mcp.chainstack.com
   installCmd: get mcp.chainstack.com
-  lastFetched: '2026-12-26T04:16:10.209Z'
+  lastFetched: '2026-12-26T12:18:15.002Z'
 repoInfo:
   language: null
   license: MIT
