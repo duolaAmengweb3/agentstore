@@ -10,12 +10,10 @@ tagline_en: 'kukapay whale tracker — Whale Alert API wrapper, 52 stars'
 tagline_zh: 'kukapay 鲸鱼追踪:Whale Alert API 封装,52 star'
 metrics:
   smitheryCalls: 421
-  githubStars: 59
+  githubStars: 60
   lastPush: '2025-05-07T17:24:04Z'
   archived: false
   _history:
-    - t: '2026-12-22T22:41:49.696Z'
-      v: 590
     - t: '2026-12-23T04:31:14.307Z'
       v: 590
     - t: '2026-12-23T12:59:25.181Z'
@@ -38,8 +36,10 @@ metrics:
       v: 590
     - t: '2026-12-26T12:18:09.718Z'
       v: 590
-  lastAutoUpdated: '2026-12-26T12:18:09.718Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-26T21:18:11.619Z'
+      v: 600
+  lastAutoUpdated: '2026-12-26T21:18:11.619Z'
+  weeklyGrowthPct: 2
 fetch:
   github: kukapay/whale-tracker-mcp
 readme:
@@ -67,7 +67,7 @@ readme:
       to the Whale Alert API.
   examples:
     - mcp dev whale_tracker.py --with-editable .
-  lastFetched: '2026-12-26T12:18:21.006Z'
+  lastFetched: '2026-12-26T21:18:21.798Z'
 repoInfo:
   language: Python
   license: MIT

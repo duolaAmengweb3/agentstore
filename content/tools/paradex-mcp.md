@@ -17,8 +17,6 @@ metrics:
   lastPush: '2026-06-18T15:30:04Z'
   archived: true
   _history:
-    - t: '2026-12-22T22:41:51.119Z'
-      v: 90
     - t: '2026-12-23T04:31:15.708Z'
       v: 90
     - t: '2026-12-23T12:59:26.385Z'
@@ -41,7 +39,9 @@ metrics:
       v: 90
     - t: '2026-12-26T12:18:11.121Z'
       v: 90
-  lastAutoUpdated: '2026-12-26T12:18:11.121Z'
+    - t: '2026-12-26T21:18:13.088Z'
+      v: 90
+  lastAutoUpdated: '2026-12-26T21:18:13.088Z'
 fetch:
   github: sv/mcp-paradex-py
 readme:
@@ -57,7 +57,7 @@ readme:
     - claude mcp add paradex uvx mcp-paradex
     - npx -y @smithery/cli install @sv/mcp-paradex-py --client claude
   installCmd: claude mcp add paradex uvx mcp-paradex
-  lastFetched: '2026-12-26T12:18:22.494Z'
+  lastFetched: '2026-12-26T21:18:23.142Z'
 repoInfo:
   language: Python
   license: MIT
