@@ -12,12 +12,10 @@ tagline_en: >-
 tagline_zh: 'Drift 官方 Python SDK;已集成 Solana Agent Kit,可被 Eliza / LangChain 直接调用'
 metrics:
   npmMonthly: 2134
-  githubStars: 109
+  githubStars: 108
   lastPush: '2026-06-23T08:14:03Z'
   archived: true
   _history:
-    - t: '2026-12-23T12:59:22.248Z'
-      v: 3224
     - t: '2026-12-23T22:29:55.226Z'
       v: 3224
     - t: '2026-12-24T04:38:07.415Z'
@@ -40,8 +38,10 @@ metrics:
       v: 3224
     - t: '2026-12-27T03:56:20.471Z'
       v: 3224
-  lastAutoUpdated: '2026-12-27T03:56:20.471Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-27T12:32:16.696Z'
+      v: 3214
+  lastAutoUpdated: '2026-12-27T12:32:16.696Z'
+  weeklyGrowthPct: -0.0
 fetch:
   github: drift-labs/driftpy
 readme:
@@ -49,7 +49,7 @@ readme:
     DriftPy is the Python client for the Drift protocol. It allows you to trade
     and fetch data from Drift using Python.
   installCmd: pip install driftpy
-  lastFetched: '2026-12-27T03:56:31.420Z'
+  lastFetched: '2026-12-27T12:32:27.110Z'
 repoInfo:
   language: Python
   license: null

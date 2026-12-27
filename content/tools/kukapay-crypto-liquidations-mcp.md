@@ -10,12 +10,10 @@ tagline_en: Binance liquidation real-time stream
 tagline_zh: Binance 清算实时流
 metrics:
   smitheryCalls: 312
-  githubStars: 8
+  githubStars: 9
   lastPush: '2025-05-06T08:53:13Z'
   archived: false
   _history:
-    - t: '2026-12-23T12:59:23.866Z'
-      v: 80
     - t: '2026-12-23T22:29:57.029Z'
       v: 80
     - t: '2026-12-24T04:38:09.309Z'
@@ -38,8 +36,10 @@ metrics:
       v: 80
     - t: '2026-12-27T03:56:22.227Z'
       v: 80
-  lastAutoUpdated: '2026-12-27T03:56:22.227Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-27T12:32:18.291Z'
+      v: 90
+  lastAutoUpdated: '2026-12-27T12:32:18.291Z'
+  weeklyGrowthPct: 13
 fetch:
   github: kukapay/crypto-liquidations-mcp
 readme:
@@ -62,7 +62,7 @@ readme:
     - >-
       Generates a prompt to analyze liquidation trends across all symbols,
       leveraging the get_latest_liquidations tool.
-  lastFetched: '2026-12-27T03:56:34.050Z'
+  lastFetched: '2026-12-27T12:32:29.613Z'
 repoInfo:
   language: Python
   license: MIT
