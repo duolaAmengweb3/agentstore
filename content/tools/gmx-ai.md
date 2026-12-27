@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-12-10T10:12:03Z'
   archived: false
   _history:
-    - t: '2026-12-23T04:31:11.980Z'
-      v: 100
     - t: '2026-12-23T12:59:22.830Z'
       v: 100
     - t: '2026-12-23T22:29:55.910Z'
@@ -40,7 +38,9 @@ metrics:
       v: 100
     - t: '2026-12-26T21:18:09.594Z'
       v: 100
-  lastAutoUpdated: '2026-12-26T21:18:09.594Z'
+    - t: '2026-12-27T03:56:21.166Z'
+      v: 100
+  lastAutoUpdated: '2026-12-27T03:56:21.166Z'
 fetch:
   github: gmx-io/gmx-ai
 readme:
@@ -50,7 +50,7 @@ readme:
   installCmd: |-
     /plugin marketplace add gmx-io/gmx-ai
     /plugin install gmx-io@gmx-ai
-  lastFetched: '2026-12-26T21:18:18.932Z'
+  lastFetched: '2026-12-27T03:56:32.100Z'
 repoInfo:
   language: null
   license: MIT

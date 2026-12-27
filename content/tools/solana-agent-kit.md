@@ -12,11 +12,9 @@ tagline_en: >-
 tagline_zh: 'Solana 默认 agent framework(SendAI),60+ 动作,Jupiter / Drift / Orca 全内置'
 metrics:
   npmMonthly: 6081
-  githubStars: 1794
-  weeklyGrowthPct: 1
+  githubStars: 1796
+  weeklyGrowthPct: 0
   _history:
-    - t: '2026-12-23T04:31:16.096Z'
-      v: 23857
     - t: '2026-12-23T12:59:26.931Z'
       v: 23965
     - t: '2026-12-23T22:30:00.404Z'
@@ -39,7 +37,9 @@ metrics:
       v: 24011
     - t: '2026-12-26T21:18:13.475Z'
       v: 24021
-  lastAutoUpdated: '2026-12-26T21:18:13.475Z'
+    - t: '2026-12-27T03:56:25.443Z'
+      v: 24041
+  lastAutoUpdated: '2026-12-27T03:56:25.443Z'
   lastPush: '2026-05-14T18:46:54Z'
   archived: false
 fetch:
@@ -56,7 +56,7 @@ readme:
     - const keyPair = Keypair.fromSecretKey(bs58.decode("YOUR_SECRET_KEY"))
     - const wallet = new KeypairWallet(keyPair)
     - const agent = new SolanaAgentKit(
-  lastFetched: '2026-12-26T21:18:24.000Z'
+  lastFetched: '2026-12-27T03:56:38.217Z'
 repoInfo:
   language: TypeScript
   license: Apache-2.0
