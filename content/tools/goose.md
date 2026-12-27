@@ -9,12 +9,10 @@ score: 7.8
 tagline_en: 'Block''s open-source on-device AI agent, MCP-capable'
 tagline_zh: 'Block 开源的本机 AI agent,支持 MCP'
 metrics:
-  githubStars: 58271
+  githubStars: 58282
   lastPush: '2026-12-25T17:30:48Z'
   archived: false
   _history:
-    - t: '2026-12-23T22:29:56.108Z'
-      v: 581350
     - t: '2026-12-24T04:38:08.441Z'
       v: 581470
     - t: '2026-12-24T13:06:11.635Z'
@@ -37,13 +35,15 @@ metrics:
       v: 582640
     - t: '2026-12-27T12:32:17.485Z'
       v: 582710
-  lastAutoUpdated: '2026-12-27T12:32:17.485Z'
+    - t: '2026-12-27T21:48:50.983Z'
+      v: 582820
+  lastAutoUpdated: '2026-12-27T21:48:50.983Z'
   weeklyGrowthPct: 0
 fetch:
   github: block/goose
 readme:
   about: _Build agents that run anywhere with oi-kit._
-  lastFetched: '2026-12-27T12:32:28.311Z'
+  lastFetched: '2026-12-27T21:49:01.210Z'
 repoInfo:
   language: Rust
   license: Apache-2.0
@@ -53,7 +53,7 @@ repoInfo:
     - ai-agents
     - mcp
   contributors: 451
-  openIssues: 700
+  openIssues: 710
   archived: false
   createdAt: '2024-08-23T19:03:36Z'
   defaultBranch: main
