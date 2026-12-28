@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-06-15T02:39:39Z'
   archived: false
   _history:
-    - t: '2026-12-24T13:06:13.184Z'
-      v: 80
     - t: '2026-12-24T22:25:52.734Z'
       v: 80
     - t: '2026-12-25T04:17:57.201Z'
@@ -37,7 +35,9 @@ metrics:
       v: 80
     - t: '2026-12-28T04:23:02.855Z'
       v: 80
-  lastAutoUpdated: '2026-12-28T04:23:02.855Z'
+    - t: '2026-12-28T15:24:10.719Z'
+      v: 80
+  lastAutoUpdated: '2026-12-28T15:24:10.719Z'
   weeklyGrowthPct: 0
 fetch:
   github: kukapay/memecoin-radar-mcp
@@ -65,7 +65,7 @@ readme:
   installCmd: |-
     git clone https://github.com/kukapay/memecoin-radar-mcp.git
        cd memecoin-radar-mcp
-  lastFetched: '2026-12-28T04:23:14.715Z'
+  lastFetched: '2026-12-28T15:24:21.836Z'
 repoInfo:
   language: Python
   license: MIT

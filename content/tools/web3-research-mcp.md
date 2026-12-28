@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-12-03T14:34:26Z'
   archived: false
   _history:
-    - t: '2026-12-24T13:06:19.065Z'
-      v: 1740
     - t: '2026-12-24T22:25:56.157Z'
       v: 1740
     - t: '2026-12-25T04:18:00.808Z'
@@ -38,14 +36,16 @@ metrics:
       v: 1740
     - t: '2026-12-28T04:23:06.421Z'
       v: 1740
-  lastAutoUpdated: '2026-12-28T04:23:06.421Z'
+    - t: '2026-12-28T15:24:13.935Z'
+      v: 1740
+  lastAutoUpdated: '2026-12-28T15:24:13.935Z'
 fetch:
   github: aaronjmars/web3-research-mcp
 readme:
   about: >-
     Local MCP server for deep crypto token research across CoinGecko, DeFiLlama
     and web search. Free, no API key.
-  lastFetched: '2026-12-28T04:23:18.478Z'
+  lastFetched: '2026-12-28T15:24:25.938Z'
 repoInfo:
   language: TypeScript
   license: MIT

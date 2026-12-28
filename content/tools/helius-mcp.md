@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-12-24T15:58:15Z'
   archived: false
   _history:
-    - t: '2026-12-24T13:06:11.931Z'
-      v: 5961
     - t: '2026-12-24T22:25:51.583Z'
       v: 5961
     - t: '2026-12-25T04:17:56.084Z'
@@ -38,7 +36,9 @@ metrics:
       v: 5961
     - t: '2026-12-28T04:23:01.788Z'
       v: 5961
-  lastAutoUpdated: '2026-12-28T04:23:01.788Z'
+    - t: '2026-12-28T15:24:09.664Z'
+      v: 5961
+  lastAutoUpdated: '2026-12-28T15:24:09.664Z'
   weeklyGrowthPct: 0
 fetch:
   github: helius-labs/core-ai
@@ -54,7 +54,7 @@ readme:
     npm install -g helius-cli
     # or
     pnpm add -g helius-cli
-  lastFetched: '2026-12-28T04:23:12.326Z'
+  lastFetched: '2026-12-28T15:24:19.602Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -65,7 +65,7 @@ repoInfo:
     - mcp
     - solana
   contributors: 18
-  openIssues: 8
+  openIssues: 9
   archived: false
   createdAt: '2026-02-05T10:18:06Z'
   defaultBranch: main
