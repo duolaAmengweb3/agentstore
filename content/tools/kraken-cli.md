@@ -11,13 +11,11 @@ tagline_en: >-
   AI-native CLI
 tagline_zh: 'Rust 单文件二进制,内置 MCP,NDJSON 输出 — 首个真正 AI-native 的 CLI'
 metrics:
-  githubStars: 1215
-  weeklyGrowthPct: 5
+  githubStars: 1220
+  weeklyGrowthPct: 4
   lastPush: '2026-12-10T18:19:47Z'
   archived: false
   _history:
-    - t: '2026-12-24T04:38:09.352Z'
-      v: 11620
     - t: '2026-12-24T13:06:12.546Z'
       v: 11680
     - t: '2026-12-24T22:25:52.115Z'
@@ -40,7 +38,9 @@ metrics:
       v: 12090
     - t: '2026-12-27T21:48:51.870Z'
       v: 12150
-  lastAutoUpdated: '2026-12-27T21:48:51.870Z'
+    - t: '2026-12-28T04:23:02.193Z'
+      v: 12200
+  lastAutoUpdated: '2026-12-28T04:23:02.193Z'
 fetch:
   github: krakenfx/kraken-cli
 readme:
@@ -66,7 +66,7 @@ readme:
     source "$HOME/.cargo/env"
 
     kraken ticker BTCUSD
-  lastFetched: '2026-12-27T21:49:02.057Z'
+  lastFetched: '2026-12-28T04:23:13.213Z'
 repoInfo:
   language: Rust
   license: MIT

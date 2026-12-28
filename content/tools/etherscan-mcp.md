@@ -17,8 +17,6 @@ metrics:
   lastPush: '2024-12-31T17:34:18Z'
   archived: false
   _history:
-    - t: '2026-12-24T04:38:07.938Z'
-      v: 300
     - t: '2026-12-24T13:06:11.114Z'
       v: 300
     - t: '2026-12-24T22:25:50.768Z'
@@ -41,7 +39,9 @@ metrics:
       v: 300
     - t: '2026-12-27T21:48:50.425Z'
       v: 300
-  lastAutoUpdated: '2026-12-27T21:48:50.425Z'
+    - t: '2026-12-28T04:23:00.927Z'
+      v: 300
+  lastAutoUpdated: '2026-12-28T04:23:00.927Z'
 fetch:
   github: crazyrabbitLTC/mcp-etherscan-server
 readme:
@@ -60,7 +60,7 @@ readme:
   installCmd: |-
     git clone [your-repo-url]
     cd mcp-etherscan-server
-  lastFetched: '2026-12-27T21:49:00.377Z'
+  lastFetched: '2026-12-28T04:23:11.453Z'
 repoInfo:
   language: TypeScript
   license: MIT
