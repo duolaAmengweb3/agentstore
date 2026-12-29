@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-05-05T11:48:39Z'
   archived: false
   _history:
-    - t: '2026-12-24T22:25:47.906Z'
-      v: 3661
     - t: '2026-12-25T04:17:52.366Z'
       v: 3661
     - t: '2026-12-25T12:57:07.285Z'
@@ -38,7 +36,9 @@ metrics:
       v: 3661
     - t: '2026-12-28T15:24:05.678Z'
       v: 3661
-  lastAutoUpdated: '2026-12-28T15:24:05.678Z'
+    - t: '2026-12-29T01:25:49.797Z'
+      v: 3661
+  lastAutoUpdated: '2026-12-29T01:25:49.797Z'
   weeklyGrowthPct: 0
 fetch:
   github: Bankless/onchain-mcp
@@ -47,7 +47,7 @@ readme:
     MCP (Model Context Protocol) server for blockchain data interaction through
     the Bankless API.
   installCmd: npm install @bankless/onchain-mcp
-  lastFetched: '2026-12-28T15:24:14.793Z'
+  lastFetched: '2026-12-29T01:25:59.169Z'
 repoInfo:
   language: TypeScript
   license: null
