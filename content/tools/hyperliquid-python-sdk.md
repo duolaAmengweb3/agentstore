@@ -17,8 +17,6 @@ metrics:
   lastPush: '2026-12-04T04:11:39Z'
   archived: false
   _history:
-    - t: '2026-12-25T12:57:11.002Z'
-      v: 38393
     - t: '2026-12-25T22:23:39.582Z'
       v: 38393
     - t: '2026-12-26T04:16:03.564Z'
@@ -41,13 +39,15 @@ metrics:
       v: 38463
     - t: '2026-12-29T14:26:01.571Z'
       v: 38493
-  lastAutoUpdated: '2026-12-29T14:26:01.571Z'
+    - t: '2026-12-29T22:59:28.324Z'
+      v: 38493
+  lastAutoUpdated: '2026-12-29T22:59:28.324Z'
 fetch:
   github: hyperliquid-dex/hyperliquid-python-sdk
 readme:
   about: SDK for Hyperliquid API trading with Python.
   installCmd: pip install hyperliquid-python-sdk
-  lastFetched: '2026-12-29T14:26:11.917Z'
+  lastFetched: '2026-12-29T22:59:39.137Z'
 repoInfo:
   language: Python
   license: MIT
