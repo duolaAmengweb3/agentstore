@@ -9,12 +9,10 @@ score: 7.7
 tagline_en: 'DexScreener MCP — pair data + charts + new-pool discovery, free API'
 tagline_zh: 'DexScreener MCP:pair 数据 + K 线 + 新池发现,免费 API'
 metrics:
-  githubStars: 25
+  githubStars: 26
   lastPush: '2025-01-06T14:59:12Z'
   archived: false
   _history:
-    - t: '2026-12-25T04:17:54.569Z'
-      v: 250
     - t: '2026-12-25T12:57:09.466Z'
       v: 250
     - t: '2026-12-25T22:23:37.997Z'
@@ -37,8 +35,10 @@ metrics:
       v: 250
     - t: '2026-12-29T01:25:52.109Z'
       v: 250
-  lastAutoUpdated: '2026-12-29T01:25:52.109Z'
-  weeklyGrowthPct: 0
+    - t: '2026-12-29T14:25:59.854Z'
+      v: 260
+  lastAutoUpdated: '2026-12-29T14:25:59.854Z'
+  weeklyGrowthPct: 4
 fetch:
   github: openSVM/dexscreener-mcp-server
 readme:
@@ -56,7 +56,7 @@ readme:
     npm install
     npm run build
     npm run setup
-  lastFetched: '2026-12-29T01:26:02.849Z'
+  lastFetched: '2026-12-29T14:26:10.493Z'
 repoInfo:
   language: JavaScript
   license: Unlicense
