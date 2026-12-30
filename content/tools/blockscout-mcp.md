@@ -15,8 +15,6 @@ metrics:
   lastPush: '2026-12-29T16:34:32Z'
   archived: false
   _history:
-    - t: '2026-12-25T22:23:35.772Z'
-      v: 500
     - t: '2026-12-26T04:16:00.341Z'
       v: 500
     - t: '2026-12-26T12:18:04.848Z'
@@ -39,7 +37,9 @@ metrics:
       v: 500
     - t: '2026-12-29T22:59:24.951Z'
       v: 500
-  lastAutoUpdated: '2026-12-29T22:59:24.951Z'
+    - t: '2026-12-30T04:40:19.403Z'
+      v: 500
+  lastAutoUpdated: '2026-12-30T04:40:19.403Z'
 fetch:
   github: blockscout/mcp-server
 readme:
@@ -47,7 +47,7 @@ readme:
     The Model Context Protocol (MCP) is an open protocol designed to allow AI
     agents, IDEs, and automation tools to consume, query, and analyze structured
     data through context-aware APIs.
-  lastFetched: '2026-12-29T22:59:35.090Z'
+  lastFetched: '2026-12-30T04:40:29.342Z'
 repoInfo:
   language: Python
   license: NOASSERTION
