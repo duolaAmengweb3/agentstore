@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-06-23T08:14:03Z'
   archived: true
   _history:
-    - t: '2026-12-26T04:16:02.067Z'
-      v: 3224
     - t: '2026-12-26T12:18:06.707Z'
       v: 3224
     - t: '2026-12-26T21:18:08.614Z'
@@ -40,7 +38,9 @@ metrics:
       v: 3214
     - t: '2026-12-30T04:40:21.297Z'
       v: 3214
-  lastAutoUpdated: '2026-12-30T04:40:21.297Z'
+    - t: '2026-12-30T13:32:56.914Z'
+      v: 3214
+  lastAutoUpdated: '2026-12-30T13:32:56.914Z'
   weeklyGrowthPct: -0.0
 fetch:
   github: drift-labs/driftpy
@@ -49,7 +49,7 @@ readme:
     DriftPy is the Python client for the Drift protocol. It allows you to trade
     and fetch data from Drift using Python.
   installCmd: pip install driftpy
-  lastFetched: '2026-12-30T04:40:31.726Z'
+  lastFetched: '2026-12-30T13:33:08.288Z'
 repoInfo:
   language: Python
   license: null

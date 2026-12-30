@@ -13,8 +13,6 @@ metrics:
   lastPush: '2026-03-17T15:34:46Z'
   archived: false
   _history:
-    - t: '2026-12-26T04:16:04.150Z'
-      v: 280
     - t: '2026-12-26T12:18:08.419Z'
       v: 280
     - t: '2026-12-26T21:18:10.518Z'
@@ -37,7 +35,9 @@ metrics:
       v: 280
     - t: '2026-12-30T04:40:22.937Z'
       v: 280
-  lastAutoUpdated: '2026-12-30T04:40:22.937Z'
+    - t: '2026-12-30T13:32:58.713Z'
+      v: 280
+  lastAutoUpdated: '2026-12-30T13:32:58.713Z'
   weeklyGrowthPct: 0
 fetch:
   github: Kucoin/kucoin-skills-hub
@@ -51,7 +51,7 @@ readme:
       npx skills add https://github.com/Kucoin/kucoin-skills-hub --full-depth
       --skill spot
   installCmd: 'npx skills add https://github.com/Kucoin/kucoin-skills-hub --full-depth'
-  lastFetched: '2026-12-30T04:40:33.585Z'
+  lastFetched: '2026-12-30T13:33:10.520Z'
 repoInfo:
   language: null
   license: MIT
