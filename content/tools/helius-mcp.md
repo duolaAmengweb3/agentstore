@@ -11,11 +11,9 @@ tagline_zh: 'Helius 官方 MCP(Solana):60 个工具覆盖 RPC / tx / webhook / s
 metrics:
   npmMonthly: 5621
   githubStars: 34
-  lastPush: '2026-12-30T04:47:34Z'
+  lastPush: '2026-12-30T20:14:23Z'
   archived: false
   _history:
-    - t: '2026-12-26T12:18:07.936Z'
-      v: 5961
     - t: '2026-12-26T21:18:10.005Z'
       v: 5961
     - t: '2026-12-27T03:56:21.639Z'
@@ -38,7 +36,9 @@ metrics:
       v: 5961
     - t: '2026-12-30T13:32:58.184Z'
       v: 5961
-  lastAutoUpdated: '2026-12-30T13:32:58.184Z'
+    - t: '2026-12-30T23:26:11.893Z'
+      v: 5961
+  lastAutoUpdated: '2026-12-30T23:26:11.893Z'
   weeklyGrowthPct: 0
 fetch:
   github: helius-labs/core-ai
@@ -54,7 +54,7 @@ readme:
     npm install -g helius-cli
     # or
     pnpm add -g helius-cli
-  lastFetched: '2026-12-30T13:33:09.389Z'
+  lastFetched: '2026-12-30T23:26:21.859Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -65,7 +65,7 @@ repoInfo:
     - mcp
     - solana
   contributors: 21
-  openIssues: 5
+  openIssues: 6
   archived: false
   createdAt: '2026-02-05T10:18:06Z'
   defaultBranch: main
