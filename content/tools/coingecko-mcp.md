@@ -15,8 +15,6 @@ metrics:
   githubStars: 221
   weeklyGrowthPct: 2
   _history:
-    - t: '2026-12-26T21:18:08.201Z'
-      v: 6376
     - t: '2026-12-27T03:56:19.781Z'
       v: 6376
     - t: '2026-12-27T12:32:16.133Z'
@@ -39,7 +37,9 @@ metrics:
       v: 6512
     - t: '2026-12-30T23:26:10.227Z'
       v: 6512
-  lastAutoUpdated: '2026-12-30T23:26:10.227Z'
+    - t: '2026-12-31T04:45:53.122Z'
+      v: 6512
+  lastAutoUpdated: '2026-12-31T04:45:53.122Z'
 fetch:
   npm: '@coingecko/coingecko-mcp'
 summary_en: >-

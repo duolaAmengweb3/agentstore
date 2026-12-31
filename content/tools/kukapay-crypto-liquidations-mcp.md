@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-05-06T08:53:13Z'
   archived: false
   _history:
-    - t: '2026-12-26T21:18:10.502Z'
-      v: 80
     - t: '2026-12-27T03:56:22.227Z'
       v: 80
     - t: '2026-12-27T12:32:18.291Z'
@@ -38,7 +36,9 @@ metrics:
       v: 90
     - t: '2026-12-30T23:26:12.321Z'
       v: 90
-  lastAutoUpdated: '2026-12-30T23:26:12.321Z'
+    - t: '2026-12-31T04:45:55.385Z'
+      v: 90
+  lastAutoUpdated: '2026-12-31T04:45:55.385Z'
   weeklyGrowthPct: 13
 fetch:
   github: kukapay/crypto-liquidations-mcp
@@ -62,7 +62,7 @@ readme:
     - >-
       Generates a prompt to analyze liquidation trends across all symbols,
       leveraging the get_latest_liquidations tool.
-  lastFetched: '2026-12-30T23:26:23.316Z'
+  lastFetched: '2026-12-31T04:46:07.427Z'
 repoInfo:
   language: Python
   license: MIT
