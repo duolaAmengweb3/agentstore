@@ -11,12 +11,10 @@ tagline_en: >-
   new AI crypto projects in 2026
 tagline_zh: '加密自治 agent 第一框架:TS 多 agent 模拟,45+ plugin,超一半新 AI crypto 项目在用'
 metrics:
-  npmMonthly: 69681
-  githubStars: 20027
-  weeklyGrowthPct: -0.0
+  npmMonthly: 70058
+  githubStars: 20028
+  weeklyGrowthPct: 0
   _history:
-    - t: '2026-12-27T03:56:20.384Z'
-      v: 270533
     - t: '2026-12-27T12:32:16.637Z'
       v: 269623
     - t: '2026-12-27T21:48:50.121Z'
@@ -39,7 +37,9 @@ metrics:
       v: 269961
     - t: '2026-12-31T04:45:53.674Z'
       v: 269951
-  lastAutoUpdated: '2026-12-31T04:45:53.674Z'
+    - t: '2026-12-31T13:47:55.345Z'
+      v: 270338
+  lastAutoUpdated: '2026-12-31T13:47:55.345Z'
   lastPush: '2026-12-26T02:40:03Z'
   archived: false
 fetch:
@@ -52,7 +52,7 @@ readme:
     on the device; the cloud serves identity, billing and model access. The
     specification covers requirements, Quint models, and the generated contracts
     for the VibeLang and Effect implementation.
-  lastFetched: '2026-12-31T04:46:05.333Z'
+  lastFetched: '2026-12-31T13:48:06.580Z'
 repoInfo:
   language: TypeScript
   license: MIT
@@ -66,7 +66,7 @@ repoInfo:
     - discord
     - eliza
   contributors: 34
-  openIssues: 11783
+  openIssues: 11795
   archived: false
   createdAt: '2024-07-09T07:55:40Z'
   defaultBranch: develop

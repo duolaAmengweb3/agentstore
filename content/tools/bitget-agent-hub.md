@@ -16,8 +16,6 @@ metrics:
   lastPush: '2026-06-30T05:59:11Z'
   archived: false
   _history:
-    - t: '2026-12-27T03:56:18.680Z'
-      v: 2420
     - t: '2026-12-27T12:32:15.156Z'
       v: 2420
     - t: '2026-12-27T21:48:48.298Z'
@@ -40,7 +38,9 @@ metrics:
       v: 2440
     - t: '2026-12-31T04:45:51.926Z'
       v: 2440
-  lastAutoUpdated: '2026-12-31T04:45:51.926Z'
+    - t: '2026-12-31T13:47:53.673Z'
+      v: 2440
+  lastAutoUpdated: '2026-12-31T13:47:53.673Z'
 fetch:
   github: BitgetLimited/agent_hub
 readme:
@@ -56,7 +56,7 @@ readme:
       description: Switch a package to a specific published version
     - name: 'install [pkg] [--target ]'
       description: Deploy an already-installed package's skills to your AI tools
-  lastFetched: '2026-12-31T04:46:02.163Z'
+  lastFetched: '2026-12-31T13:48:02.989Z'
 repoInfo:
   language: JavaScript
   license: MIT
