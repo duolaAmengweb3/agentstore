@@ -9,12 +9,10 @@ score: 8.3
 tagline_en: Jupiter official Rust SDK (Swap API V6) — quote → swap two-phase execution
 tagline_zh: 'Jupiter 官方 Rust SDK(Swap API V6):quote → swap 两阶段执行'
 metrics:
-  githubStars: 204
+  githubStars: 205
   lastPush: '2026-12-17T21:08:56Z'
   archived: true
   _history:
-    - t: '2026-12-27T12:32:18.009Z'
-      v: 2040
     - t: '2026-12-27T21:48:51.498Z'
       v: 2040
     - t: '2026-12-28T04:23:01.939Z'
@@ -37,7 +35,9 @@ metrics:
       v: 2040
     - t: '2026-12-31T13:47:56.711Z'
       v: 2040
-  lastAutoUpdated: '2026-12-31T13:47:56.711Z'
+    - t: '2026-12-31T23:03:06.583Z'
+      v: 2050
+  lastAutoUpdated: '2026-12-31T23:03:06.583Z'
   weeklyGrowthPct: 0
 fetch:
   github: jup-ag/jupiter-swap-api-client
@@ -68,7 +68,7 @@ readme:
   installCmd: |-
     [dependencies]
         jupiter-swap-api-client = { git = "https://github.com/jup-ag/jupiter-swap-api-client.git", package = "jupiter-swap-api-client"}
-  lastFetched: '2026-12-31T13:48:07.998Z'
+  lastFetched: '2026-12-31T23:03:17.167Z'
 repoInfo:
   language: Rust
   license: null
