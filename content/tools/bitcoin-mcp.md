@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-08-01T09:38:50Z'
   archived: false
   _history:
-    - t: '2026-12-28T15:24:06.197Z'
-      v: 770
     - t: '2026-12-29T01:25:50.373Z'
       v: 770
     - t: '2026-12-29T14:25:58.002Z'
@@ -37,13 +35,15 @@ metrics:
       v: 770
     - t: '2027-01-01T14:23:03.398Z'
       v: 770
-  lastAutoUpdated: '2027-01-01T14:23:03.398Z'
+    - t: '2027-01-01T23:09:46.047Z'
+      v: 770
+  lastAutoUpdated: '2027-01-01T23:09:46.047Z'
   weeklyGrowthPct: 0
 fetch:
   github: AbdelStark/bitcoin-mcp
 readme:
   about: Documentation Try with Claude Try with Goose
-  lastFetched: '2027-01-01T14:23:12.987Z'
+  lastFetched: '2027-01-01T23:09:54.992Z'
 repoInfo:
   language: TypeScript
   license: MIT

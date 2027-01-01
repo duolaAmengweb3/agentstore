@@ -14,8 +14,6 @@ metrics:
   npmMonthly: 310442
   githubStars: 123
   _history:
-    - t: '2026-12-28T15:24:13.427Z'
-      v: 294046
     - t: '2026-12-29T01:25:57.771Z'
       v: 294046
     - t: '2026-12-29T14:26:05.868Z'
@@ -38,7 +36,9 @@ metrics:
       v: 310577
     - t: '2027-01-01T14:23:10.311Z'
       v: 311672
-  lastAutoUpdated: '2027-01-01T14:23:10.311Z'
+    - t: '2027-01-01T23:09:52.977Z'
+      v: 311672
+  lastAutoUpdated: '2027-01-01T23:09:52.977Z'
   weeklyGrowthPct: 6
 fetch:
   npm: thirdweb
