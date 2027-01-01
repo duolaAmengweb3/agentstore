@@ -14,8 +14,6 @@ metrics:
   lastPush: '2025-10-22T15:44:43Z'
   archived: false
   _history:
-    - t: '2026-12-27T21:48:49.512Z'
-      v: 4011
     - t: '2026-12-28T04:23:00.158Z'
       v: 4011
     - t: '2026-12-28T15:24:07.786Z'
@@ -38,7 +36,9 @@ metrics:
       v: 4011
     - t: '2026-12-31T23:03:04.599Z'
       v: 4011
-  lastAutoUpdated: '2026-12-31T23:03:04.599Z'
+    - t: '2027-01-01T05:00:34.571Z'
+      v: 4011
+  lastAutoUpdated: '2027-01-01T05:00:34.571Z'
   weeklyGrowthPct: 0
 fetch:
   github: coinbase/payments-mcp
@@ -46,7 +46,7 @@ readme:
   about: >-
     Payments MCP is an MCP server & companion wallet app that combines wallets,
     onramps, and payments via x402 into a single solution for agentic commerce.
-  lastFetched: '2026-12-31T23:03:14.382Z'
+  lastFetched: '2027-01-01T05:00:44.227Z'
 repoInfo:
   language: TypeScript
   license: NOASSERTION
