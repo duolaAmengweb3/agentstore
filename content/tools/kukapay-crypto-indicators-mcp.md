@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-12-06T01:07:31Z'
   archived: false
   _history:
-    - t: '2026-12-29T01:25:53.853Z'
-      v: 1330
     - t: '2026-12-29T14:26:02.106Z'
       v: 1340
     - t: '2026-12-29T22:59:28.884Z'
@@ -37,8 +35,10 @@ metrics:
       v: 1340
     - t: '2027-01-01T23:09:49.825Z'
       v: 1340
-  lastAutoUpdated: '2027-01-01T23:09:49.825Z'
-  weeklyGrowthPct: 1
+    - t: '2027-01-02T04:34:42.928Z'
+      v: 1340
+  lastAutoUpdated: '2027-01-02T04:34:42.928Z'
+  weeklyGrowthPct: 0
 fetch:
   github: kukapay/crypto-indicators-mcp
 readme:
@@ -59,7 +59,7 @@ readme:
     - >-
       Modular Design — Indicators and strategies are categorized for easy
       maintenance.
-  lastFetched: '2027-01-01T23:09:59.897Z'
+  lastFetched: '2027-01-02T04:34:54.417Z'
 repoInfo:
   language: JavaScript
   license: MIT
