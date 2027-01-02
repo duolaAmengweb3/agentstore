@@ -13,8 +13,6 @@ metrics:
   lastPush: '2025-08-30T03:22:04Z'
   archived: false
   _history:
-    - t: '2026-12-29T14:25:58.595Z'
-      v: 1060
     - t: '2026-12-29T22:59:25.536Z'
       v: 1060
     - t: '2026-12-30T04:40:19.876Z'
@@ -37,7 +35,9 @@ metrics:
       v: 1060
     - t: '2027-01-02T04:34:39.858Z'
       v: 1060
-  lastAutoUpdated: '2027-01-02T04:34:39.858Z'
+    - t: '2027-01-02T12:55:00.003Z'
+      v: 1060
+  lastAutoUpdated: '2027-01-02T12:55:00.003Z'
   weeklyGrowthPct: 0
 fetch:
   github: TermiX-official/bsc-mcp
@@ -65,7 +65,7 @@ readme:
     - >-
       Real-time wallet monitoring - Track balances and positions across multiple
       tokens
-  lastFetched: '2027-01-02T04:34:49.813Z'
+  lastFetched: '2027-01-02T12:55:09.067Z'
 repoInfo:
   language: TypeScript
   license: null

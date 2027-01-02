@@ -14,8 +14,6 @@ metrics:
   lastPush: '2026-12-31T14:31:23Z'
   archived: false
   _history:
-    - t: '2026-12-29T14:26:03.322Z'
-      v: 3697
     - t: '2026-12-29T22:59:30.232Z'
       v: 3697
     - t: '2026-12-30T04:40:24.369Z'
@@ -38,14 +36,16 @@ metrics:
       v: 3697
     - t: '2027-01-02T04:34:44.483Z'
       v: 3697
-  lastAutoUpdated: '2027-01-02T04:34:44.483Z'
+    - t: '2027-01-02T12:55:04.010Z'
+      v: 3697
+  lastAutoUpdated: '2027-01-02T12:55:04.010Z'
   weeklyGrowthPct: 0
 fetch:
   github: elliottech/lighter-python
 readme:
   about: Python SDK for Lighter (zkLighter perpetuals exchange).
   installCmd: 'pip install git+https://github.com/elliottech/zklighter-perps-python.git'
-  lastFetched: '2027-01-02T04:34:55.993Z'
+  lastFetched: '2027-01-02T12:55:14.773Z'
 repoInfo:
   language: Python
   license: Apache-2.0

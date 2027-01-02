@@ -10,13 +10,11 @@ tagline_en: 'Generic EVM MCP — any chain, any wallet, ERC-20 support, 374 star
 tagline_zh: '通用 EVM MCP:任意 EVM 链 + 任意钱包 + ERC-20 + 签名,374 star'
 metrics:
   npmMonthly: 8921
-  githubStars: 380
+  githubStars: 381
   weeklyGrowthPct: 0
   lastPush: '2027-01-01T23:10:30Z'
   archived: false
   _history:
-    - t: '2026-12-29T14:26:03.794Z'
-      v: 12721
     - t: '2026-12-29T22:59:30.613Z'
       v: 12721
     - t: '2026-12-30T04:40:24.835Z'
@@ -39,7 +37,9 @@ metrics:
       v: 12721
     - t: '2027-01-02T04:34:45.084Z'
       v: 12721
-  lastAutoUpdated: '2027-01-02T04:34:45.084Z'
+    - t: '2027-01-02T12:55:04.454Z'
+      v: 12731
+  lastAutoUpdated: '2027-01-02T12:55:04.454Z'
 fetch:
   github: mcpdotdirect/evm-mcp-server
 readme:
@@ -51,7 +51,7 @@ readme:
     a Foundry signer, or a Safe's owners. By default the server holds no key of
     yours, so every payment waits for your approval, and you should check what
     your wallet shows before you approve. A signing m
-  lastFetched: '2027-01-02T04:34:56.528Z'
+  lastFetched: '2027-01-02T12:55:15.331Z'
 repoInfo:
   language: TypeScript
   license: MIT
